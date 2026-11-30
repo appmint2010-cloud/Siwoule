@@ -16,6 +16,17 @@
 날씨와 일정은 제작 시점에 실제로 조회한 값이며, D-day·요일·현재 시각은 페이지를 열 때마다
 자동으로 다시 계산됩니다.
 
+## 웹 주소로 열기
+
+**GitHub Pages 켜기 (권장, 한 번만)**
+1. 이 저장소의 **Settings → Pages** 로 이동
+2. *Build and deployment* → Source: **Deploy from a branch**
+3. Branch: **main**, Folder: **/ (root)** → **Save**
+4. 1~2분 뒤 `https://appmint2010-cloud.github.io/Siwoule/` 로 열립니다
+
+**바로 미리보기** — Pages를 켜기 전에도 아래 주소로 렌더링된 화면을 볼 수 있습니다.
+`https://htmlpreview.github.io/?https://github.com/appmint2010-cloud/Siwoule/blob/main/index.html`
+
 ## 폰 홈 화면에 추가하기
 
 - **Android (Chrome)** — 주소창 오른쪽 `⋮` → `홈 화면에 추가`
