@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>시월이 비서실 · 우주 최강 냥이단</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="우주 최강 냥이단의 하루를 한눈에 — 파주 날씨·대기질, 집 구하기 레이더(청약·경매), 콘텐츠 채널 진행 현황과 체크리스트.">
+<meta name="description" content="우주 최강 냥이단의 하루를 한눈에 — 파주 날씨·대기질, 콘텐츠 채널 진행 현황과 할 일 체크리스트.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f6f7fb">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="format-detection" content="telephone=no">
 <meta property="og:title" content="시월이 비서실 · 현황판">
-<meta property="og:description" content="파주 날씨·대기질, 청약·경매 일정, 콘텐츠 채널 진행 현황을 한 화면에.">
+<meta property="og:description" content="파주 날씨·대기질, 콘텐츠 채널 진행 현황과 할 일 체크리스트를 한 화면에.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='18'%20fill='%23ff6a5e'/%3E%3Cpath%20d='M19%2020h26v24'%20fill='none'%20stroke='%23fff'%20stroke-width='7'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23ff6a5e'/%3E%3Cpath%20d='M19%2020h26v24'%20fill='none'%20stroke='%23fff'%20stroke-width='7'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -337,65 +337,35 @@ main::-webkit-scrollbar{display:none}
 .attrib{margin-top:10px;font-size:8.5px;line-height:1.65;color:#a7acbd}
 .attrib a{color:#8c92a6;text-decoration:none;border-bottom:1px solid #dcdfe9}
 
-/* ---------- radar timeline ---------- */
-.tl{position:relative;padding-left:56px}
-.tl::before{
-  content:"";position:absolute;left:49px;top:6px;bottom:10px;width:2px;border-radius:99px;
-  background:linear-gradient(180deg,#ffe0da,#e6e0ff 70%,#e6e0ff);
+/* ---------- routine schedule ---------- */
+.routine{display:flex;flex-direction:column}
+.routine li{display:flex;align-items:flex-start;gap:10px;padding:9px 0}
+.routine li + li{border-top:1px dashed var(--line)}
+.rt-when{
+  flex:0 0 auto;min-width:72px;text-align:center;
+  font-size:9.5px;font-weight:900;color:#5a48de;letter-spacing:-.02em;
+  background:var(--violet-soft);border:1px solid #ded8ff;border-radius:9px;
+  padding:4px 6px;font-variant-numeric:tabular-nums;
 }
-.tl-item{position:relative;padding:9px 0 13px}
-.tl-item + .tl-item{border-top:1px dashed var(--line)}
-.tl-item::before{
-  content:"";position:absolute;left:-13px;top:14px;width:8px;height:8px;border-radius:50%;
-  background:#fff;border:3px solid var(--red);box-shadow:0 0 0 3px #fff;
+.rt-when.mint{color:#0a7d63;background:var(--mint-soft);border-color:#c3f2e3}
+.rt-body{min-width:0;display:flex;flex-direction:column;gap:1px}
+.rt-body b{font-size:11px;font-weight:800;letter-spacing:-.02em;color:var(--ink);line-height:1.45}
+.rt-body small{font-size:9.5px;font-weight:500;color:var(--muted);letter-spacing:-.02em;line-height:1.55}
+.sec-sub{display:flex;align-items:center;gap:6px;margin:13px 0 2px;padding-top:12px;border-top:1px solid var(--line)}
+.sec-sub b{font-size:10px;font-weight:900;color:#7c8299;letter-spacing:-.02em}
+.sec-sub span{margin-left:auto;font-size:8.5px;font-weight:700;color:#b3b8c8;letter-spacing:-.02em}
+.nextup{display:flex;flex-direction:column}
+.nextup li{display:flex;align-items:center;gap:9px;padding:8px 0}
+.nextup li + li{border-top:1px solid var(--line2)}
+.nu-ico{
+  flex:0 0 auto;width:26px;height:26px;border-radius:9px;display:grid;place-items:center;
+  font-size:13px;background:var(--tint,#f4f5fa);border:1px solid #fff;
 }
-.tl-item.is-next::before{border-color:var(--violet)}
-.tl-item.is-past::before{border-color:#ccd0dd}
-.tl-date{position:absolute;left:-56px;top:11px;width:42px;text-align:center}
-.tl-date b{display:block;font-size:15px;font-weight:900;line-height:1.05;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-.tl-date span{display:block;font-size:8.5px;font-weight:700;color:var(--muted);letter-spacing:-.02em}
-.tl-tags{display:flex;align-items:center;gap:5px;margin-bottom:3px}
-.ttag{
-  font-size:8.5px;font-weight:900;letter-spacing:-.02em;
-  padding:2px 6px;border-radius:6px;
-  background:#f2f3f9;color:#727a91;border:1px solid var(--line);
-}
-.ttag.violet{background:var(--violet-soft);color:#5a48de;border-color:#ded8ff}
-.ttag.amber{background:var(--amber-soft);color:#a9700a;border-color:#ffe6b5}
-.ttag.blue{background:var(--blue-soft);color:#1f74c2;border-color:#cfe6ff}
-.ttag.red{background:var(--red-soft);color:#cc3c2c;border-color:#ffd8d2}
-.dday{
-  font-size:8.5px;font-weight:900;letter-spacing:0;
-  padding:2px 5px;border-radius:6px;
-  background:var(--red-soft);color:#d2422f;border:1px solid #ffd8d2;
-  font-variant-numeric:tabular-nums;
-}
-.dday.today{background:var(--mint-soft);color:#0a7d63;border-color:#c3f2e3}
-.dday.past{background:#f4f5fa;color:#9499ab;border-color:var(--line)}
-.tl-title{font-size:12px;font-weight:900;letter-spacing:-.03em;line-height:1.4}
-.tl-sub{font-size:10px;font-weight:500;color:#6f768c;line-height:1.55;margin-top:2px;letter-spacing:-.02em}
-.tl-sub b{font-weight:800;color:var(--ink2)}
-.tl-sub .price{color:#0a8a6c;font-weight:900;font-variant-numeric:tabular-nums}
-.tl-meta{font-size:9px;font-weight:600;color:var(--muted);margin-top:3px;letter-spacing:-.02em}
-.prop{
-  display:flex;flex-wrap:wrap;align-items:baseline;gap:4px;
-  font-size:10px;color:#6f768c;margin-top:4px;letter-spacing:-.02em;
-}
-.prop .p-name{font-weight:800;color:var(--ink2)}
-.prop .p-no{font-size:9px;font-weight:700;color:#a0a5b7;font-variant-numeric:tabular-nums}
-.prop .p-price{margin-left:auto;font-weight:900;color:#0a8a6c;font-variant-numeric:tabular-nums}
-.prop small{flex:1 1 100%;font-size:9px;font-weight:500;color:var(--muted);letter-spacing:-.02em}
-.note{
-  margin-top:11px;
-  background:linear-gradient(160deg,#f7f4ff,#fdfbff);
-  border:1px solid #eae4ff;border-radius:14px;
-  padding:9px 11px;
-  font-size:9.5px;line-height:1.65;color:#6d6a86;font-weight:500;letter-spacing:-.02em;
-}
-.note b{color:#5a48de;font-weight:900;margin-right:4px}
-.bullet{display:flex;flex-direction:column;gap:5px}
-.bullet li{position:relative;padding-left:11px;font-size:10px;line-height:1.6;color:#6f768c;font-weight:500;letter-spacing:-.02em}
-.bullet li::before{content:"";position:absolute;left:2px;top:6px;width:4px;height:4px;border-radius:50%;background:#cfd3e0}
+.nu-body{min-width:0;display:flex;flex-direction:column}
+.nu-body b{font-size:10.5px;font-weight:900;letter-spacing:-.02em;line-height:1.35}
+.nu-body small{font-size:9.5px;font-weight:500;color:var(--muted);letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nextup li.is-done .nu-body small{color:#b8bccb}
+.nu-done{flex:0 0 auto;font-size:8.5px;font-weight:900;color:#0a7d63;background:var(--mint-soft);border:1px solid #c3f2e3;border-radius:999px;padding:2px 7px}
 
 /* ---------- checklist ---------- */
 .progress-card{padding:15px 15px 13px}
@@ -563,7 +533,7 @@ main::-webkit-scrollbar{display:none}
 
       <article class="banner">
         <img src="./assets/siwoule_office_banner.gif" alt="노트북으로 일하는 3D 빨간 시월이 캐릭터가 있는 아늑한 비서실" width="720" height="405" loading="eager" decoding="async">
-        <p class="bubble"><b>시월이</b>오늘 대기 5채널, 경매 D-8 체크해요!</p>
+        <p class="bubble"><b>시월이</b>오늘 대기 5채널, 맑은 하늘 13도예요!</p>
       </article>
 
       <div class="kpi" aria-label="오늘의 요약">
@@ -578,14 +548,14 @@ main::-webkit-scrollbar{display:none}
           <span class="s">남은 할 일</span>
         </div>
         <div class="kpi-cell">
-          <span class="k">이번 주 일정</span>
-          <span class="v"><b>4</b><small>건</small></span>
-          <span class="s">청약 1 · 경매 3</span>
+          <span class="k">오늘 진행률</span>
+          <span class="v"><b id="kpiPct">0</b><small>%</small></span>
+          <span class="s">체크 <span id="kpiRatio">0/17</span></span>
         </div>
         <div class="kpi-cell is-weather">
           <span class="k">파주 날씨</span>
-          <span class="v"><b>14</b><small>°</small></span>
-          <span class="s">대체로 흐림</span>
+          <span class="v"><b>13</b><small>°</small></span>
+          <span class="s">맑음</span>
         </div>
       </div>
 
@@ -666,14 +636,14 @@ main::-webkit-scrollbar{display:none}
       <article class="card">
         <div class="card-hd">
           <h2><span class="hd-ico" aria-hidden="true">🌤️</span> 파주 동패동</h2>
-          <span class="pill mint">16:00 관측</span>
+          <span class="pill mint">17:00 관측</span>
         </div>
 
         <div class="wx-main">
-          <div class="wx-temp">14<sup>°C</sup></div>
+          <div class="wx-temp">13<sup>°C</sup></div>
           <div class="wx-cond">
-            <b>대체로 흐림</b>
-            <span>체감 11° · 습도 76%</span>
+            <b>맑음</b>
+            <span>체감 10° · 습도 80%</span>
           </div>
           <div class="wx-hl">
             <div><em>최고</em>15°</div>
@@ -683,7 +653,7 @@ main::-webkit-scrollbar{display:none}
         </div>
 
         <div class="wx-tags">
-          <span class="tag">바람 남서 17km/h</span>
+          <span class="tag">바람 남서 15km/h</span>
           <span class="tag">자외선 0</span>
           <span class="tag">일출 07:28</span>
           <span class="tag">일몰 17:15</span>
@@ -692,11 +662,11 @@ main::-webkit-scrollbar{display:none}
         <div class="air">
           <div class="air-box">
             <div class="k"><span>미세먼지 PM10</span><span class="g-mid">보통</span></div>
-            <div class="v">37<u>µg/m³</u></div>
+            <div class="v">45<u>µg/m³</u></div>
           </div>
           <div class="air-box">
-            <div class="k"><span>초미세먼지 PM2.5</span><span class="g-good">좋음</span></div>
-            <div class="v">14<u>µg/m³</u></div>
+            <div class="k"><span>초미세먼지 PM2.5</span><span class="g-mid">보통</span></div>
+            <div class="v">18<u>µg/m³</u></div>
           </div>
         </div>
 
@@ -716,80 +686,37 @@ main::-webkit-scrollbar{display:none}
 
       <article class="card">
         <div class="card-hd">
-          <h2><span class="hd-ico" aria-hidden="true">🏠</span> 집 구하기 레이더</h2>
-          <span class="pill violet">파주·고양·서울</span>
+          <h2><span class="hd-ico" aria-hidden="true">🗓️</span> 콘텐츠 &amp; 루틴 스케줄</h2>
+          <span class="pill mint">자동</span>
         </div>
-        <p class="card-lead">이번 주 청약 1건, 이번 달 경매 3건이 걸려 있어요.</p>
+        <p class="card-lead">매일 도는 루틴과 채널별 다음 할 일만 모았어요.</p>
 
-        <div class="tl">
-
-          <div class="tl-item">
-            <div class="tl-date"><b>01</b><span>12월 화</span></div>
-            <div class="tl-tags">
-              <span class="ttag violet">청약</span>
-              <span class="dday" data-date="2026-12-01">D-1</span>
-            </div>
-            <div class="tl-title">고양 한신더휴 퍼스트원 1순위 접수</div>
-            <p class="tl-sub">행신동 · 102세대<br>6억 4,472만 ~ 8억 4,579만</p>
-            <p class="tl-meta">특별공급 11/30 · 당첨자 발표 12/09</p>
-          </div>
-
-          <div class="tl-item">
-            <div class="tl-date"><b>08</b><span>12월 화</span></div>
-            <div class="tl-tags">
-              <span class="ttag amber">점검</span>
-              <span class="dday" data-date="2026-12-08">D-8</span>
-            </div>
-            <div class="tl-title">파주 동패동 매각물건명세서 확인</div>
-            <p class="tl-sub"><b>2025타경64575</b> · 12/8경 명세서 확인<br>임차인 3세대 보증금 미상 → 인수 금액 확인 필수</p>
-          </div>
-
-          <div class="tl-item">
-            <div class="tl-date"><b>09</b><span>12월 수</span></div>
-            <div class="tl-tags">
-              <span class="ttag blue">입찰</span>
-              <span class="dday" data-date="2026-12-09">D-9</span>
-            </div>
-            <div class="tl-title">입찰 2건 · 10:00</div>
-            <div class="prop">
-              <span class="p-name">고양 내유동</span><span class="p-no">2026타경60749</span>
-              <span class="p-price">2억 2,988만</span>
-              <small>감정 70% · 임차인 0</small>
-            </div>
-            <div class="prop">
-              <span class="p-name">파주 당하동</span><span class="p-no">2026타경60452</span>
-              <span class="p-price">2억 7,811만</span>
-              <small>감정 49% · 임차인 0 · 토지거래허가구역</small>
-            </div>
-          </div>
-
-          <div class="tl-item">
-            <div class="tl-date"><b>15</b><span>12월 화</span></div>
-            <div class="tl-tags">
-              <span class="ttag red">매각</span>
-              <span class="dday" data-date="2026-12-15">D-15</span>
-            </div>
-            <div class="tl-title">파주 동패동 매각기일</div>
-            <p class="tl-sub"><b>2025타경64575</b> · 3층 단독·다가구 · 8회 유찰<br>최저 <span class="price">7,675만</span> · 10:00 고양지원</p>
-          </div>
-
-        </div>
-
-        <div class="note"><b>체크 포인트</b>12/8 명세서에서 인수 보증금이 크면 12/15 최저가 매력이 사라질 수 있어요. 내유동·당하동은 임차인 0건이라 권리관계가 깔끔한 편.</div>
-
-        <p class="tiny" style="text-align:left;padding:9px 2px 0">파주 신규·무순위 0건 · 11/30~12/6 접수분 없음 · 다음 스캔은 월 09:30</p>
-      </article>
-
-      <article class="card">
-        <div class="card-hd">
-          <h2><span class="hd-ico" aria-hidden="true">🐾</span> 다음 확인</h2>
-          <span class="pill">자동</span>
-        </div>
-        <ul class="bullet">
-          <li>매주 월 09:30 청약 스캔 (파주·고양·서울)</li>
-          <li>12월 초 경매 재조회 — 사이트가 2주치만 보여 12/12 이후 신건은 아직 없음</li>
-          <li>대시보드 갱신은 비서실이 직접 푸시</li>
+        <ul class="routine">
+          <li>
+            <span class="rt-when">매일 18:00</span>
+            <span class="rt-body">
+              <b>비서실 대시보드 자동 갱신</b>
+              <small>날씨·대기질·채널 현황을 새로 받아 그대로 푸시</small>
+            </span>
+          </li>
+          <li>
+            <span class="rt-when mint">매일 06:00</span>
+            <span class="rt-body">
+              <b>아침 날씨 브리핑</b>
+              <small>출근길 기온·강수·미세먼지만 짧게</small>
+            </span>
+          </li>
+          <li>
+            <span class="rt-when">2027.01.15</span>
+            <span class="rt-body">
+              <b>클립 크리에이터 공고 확인</b>
+              <small>공고가 뜨면 바로 알려드릴게요</small>
+            </span>
+          </li>
         </ul>
+
+        <div class="sec-sub"><b>채널별 다음 할 일</b><span>체크하면 바로 바뀌어요</span></div>
+        <ul class="nextup" id="nextUp"></ul>
       </article>
 
     </section>
@@ -812,7 +739,7 @@ main::-webkit-scrollbar{display:none}
       <div id="checkGroups" style="display:flex;flex-direction:column;gap:11px"></div>
 
       <p class="tiny">
-        마지막 갱신 2026.11.30 16:12 · 날씨 16:00 관측<br>
+        마지막 갱신 2026.11.30 17:20 · 날씨 17:00 관측<br>
         공개 페이지 — <a href="https://github.com/appmint2010-cloud/Siwoule" target="_blank" rel="noopener">저장소 보기</a> · 실명·연락처·주소는 담지 않았어요
       </p>
 
@@ -988,6 +915,25 @@ main::-webkit-scrollbar{display:none}
     }).join("");
   }
 
+  /* ---------- plan tab: next task per channel ---------- */
+  function buildNextUp(){
+    var host = document.getElementById("nextUp");
+    if (!host) return;
+    host.innerHTML = CHANNELS.map(function(c){
+      var nx = null;
+      for (var i = 0; i < c.items.length; i++){
+        if (!isOn(c.items[i].k)){ nx = c.items[i]; break; }
+      }
+      return '<li' + (nx ? '' : ' class="is-done"') + '>' +
+        '<span class="nu-ico" style="--tint:' + c.tint + '" aria-hidden="true">' + c.emoji + '</span>' +
+        '<span class="nu-body"><b>' + c.name + '</b><small>' +
+          (nx ? nx.t + (nx.s ? ' · ' + nx.s : '') : '할 일 다 끝냈어요') +
+        '</small></span>' +
+        (nx ? '' : '<span class="nu-done">완료</span>') +
+        '</li>';
+    }).join("");
+  }
+
   /* ---------- render ---------- */
   function render(){
     var done = 0;
@@ -1034,6 +980,11 @@ main::-webkit-scrollbar{display:none}
 
     var kw = document.getElementById("kpiWait");
     if (kw) kw.textContent = left;
+    var kp = document.getElementById("kpiPct");
+    if (kp) kp.textContent = pct;
+    var kr = document.getElementById("kpiRatio");
+    if (kr) kr.textContent = done + "/" + TOTAL;
+    buildNextUp();
     var hh = document.getElementById("homeHint");
     if (hh) hh.textContent = done + " / " + TOTAL + " 완료";
 
@@ -1168,21 +1119,6 @@ main::-webkit-scrollbar{display:none}
     var p = f.format(d).split("-");
     return { y: +p[0], m: +p[1], d: +p[2] };
   }
-  function diffDays(iso){
-    var t = kstParts(new Date());
-    var p = iso.split("-");
-    var a = Date.UTC(t.y, t.m - 1, t.d);
-    var b = Date.UTC(+p[0], +p[1] - 1, +p[2]);
-    return Math.round((b - a) / 86400000);
-  }
-  function paintDates(){
-    document.querySelectorAll(".dday[data-date]").forEach(function(el){
-      var n = diffDays(el.dataset.date);
-      el.textContent = n === 0 ? "오늘" : (n > 0 ? "D-" + n : "D+" + (-n));
-      el.classList.toggle("today", n === 0);
-      el.classList.toggle("past", n < 0);
-    });
-  }
   function paintLive(){
     var t = kstParts(new Date());
     var el = document.getElementById("liveDate");
@@ -1192,11 +1128,10 @@ main::-webkit-scrollbar{display:none}
   /* ---------- boot ---------- */
   buildGroups();
   render();
-  paintDates();
   paintLive();
   setInterval(paintLive, 60000);
   document.addEventListener("visibilitychange", function(){
-    if (!document.hidden){ paintDates(); paintLive(); render(); }
+    if (!document.hidden){ paintLive(); render(); }
   });
 })();
 </script>
