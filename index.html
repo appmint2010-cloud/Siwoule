@@ -533,7 +533,7 @@ main::-webkit-scrollbar{display:none}
 
       <article class="banner">
         <img src="./assets/siwoule_office_banner.gif" alt="노트북으로 일하는 3D 빨간 시월이 캐릭터가 있는 아늑한 비서실" width="720" height="405" loading="eager" decoding="async">
-        <p class="bubble"><b>시월이</b>오늘 대기 5채널, 대체로 맑은 하늘 13도예요!</p>
+        <p class="bubble"><b>시월이</b>구름 조금 7도예요, 내일 밤부터 비 소식!</p>
       </article>
 
       <div class="kpi" aria-label="오늘의 요약">
@@ -544,24 +544,24 @@ main::-webkit-scrollbar{display:none}
         </div>
         <div class="kpi-cell">
           <span class="k">대기 작업</span>
-          <span class="v"><b id="kpiWait">18</b><small>건</small></span>
+          <span class="v"><b id="kpiWait">19</b><small>건</small></span>
           <span class="s">남은 할 일</span>
         </div>
         <div class="kpi-cell">
           <span class="k">오늘 진행률</span>
           <span class="v"><b id="kpiPct">0</b><small>%</small></span>
-          <span class="s">체크 <span id="kpiRatio">0/18</span></span>
+          <span class="s">체크 <span id="kpiRatio">0/19</span></span>
         </div>
         <div class="kpi-cell is-weather">
           <span class="k">파주 날씨</span>
-          <span class="v"><b>13</b><small>°</small></span>
-          <span class="s">대체로 맑음</span>
+          <span class="v"><b>7</b><small>°</small></span>
+          <span class="s">구름 조금</span>
         </div>
       </div>
 
       <div class="sec-head">
         <h2>채널 현황</h2>
-        <span class="hint" id="homeHint">0 / 18 완료</span>
+        <span class="hint" id="homeHint">0 / 19 완료</span>
       </div>
 
       <div class="ch-grid">
@@ -569,7 +569,7 @@ main::-webkit-scrollbar{display:none}
         <button type="button" class="ch-card" data-card="ig" data-open="ig" style="--tint:#ffe8ef" aria-haspopup="dialog">
           <span class="ch-top"><span class="ch-ico" aria-hidden="true">📸</span><span class="badge" data-badge>대기 3</span></span>
           <span class="ch-name">인스타그램</span>
-          <span class="ch-desc">릴스 초안 2종과 원본이 대기 중</span>
+          <span class="ch-desc">낙서풍 인스타툰 1화 · 한·영 버전 업로드 대기</span>
           <span class="ch-foot"><span class="ch-count" data-count>0/3</span><span class="ch-more">상세 보기<i>›</i></span></span>
         </button>
 
@@ -597,7 +597,7 @@ main::-webkit-scrollbar{display:none}
         <button type="button" class="ch-card" data-card="yt" data-open="yt" style="--tint:#ffe9e6" aria-haspopup="dialog">
           <span class="ch-top"><span class="ch-ico" aria-hidden="true">▶️</span><span class="badge" data-badge>대기 2</span></span>
           <span class="ch-name">유튜브 쇼츠</span>
-          <span class="ch-desc">오늘 2편 인코딩 · 지난 4편 정리</span>
+          <span class="ch-desc">P 로고 쇼츠 · 고정댓글 세팅 대기</span>
           <span class="ch-foot"><span class="ch-count" data-count>0/2</span><span class="ch-more">상세 보기<i>›</i></span></span>
         </button>
 
@@ -636,51 +636,51 @@ main::-webkit-scrollbar{display:none}
       <article class="card">
         <div class="card-hd">
           <h2><span class="hd-ico" aria-hidden="true">🌤️</span> 파주 동패동</h2>
-          <span class="pill mint">18:05 관측</span>
+          <span class="pill mint">18:00 관측</span>
         </div>
 
         <div class="wx-main">
-          <div class="wx-temp">13<sup>°C</sup></div>
+          <div class="wx-temp">7<sup>°C</sup></div>
           <div class="wx-cond">
-            <b>대체로 맑음</b>
-            <span>체감 9° · 습도 83%</span>
+            <b>구름 조금</b>
+            <span>체감 6° · 습도 53%</span>
           </div>
           <div class="wx-hl">
-            <div><em>최고</em>15°</div>
-            <div><em>최저</em>4°</div>
+            <div><em>최고</em>12°</div>
+            <div><em>최저</em>3°</div>
             <div><em>강수</em>0%</div>
           </div>
         </div>
 
         <div class="wx-tags">
-          <span class="tag">바람 남풍 14km/h</span>
+          <span class="tag">바람 북서풍 6km/h</span>
           <span class="tag">자외선 0</span>
-          <span class="tag">일출 07:28</span>
-          <span class="tag">일몰 17:15</span>
+          <span class="tag">일출 07:29</span>
+          <span class="tag">일몰 17:14</span>
         </div>
 
         <div class="air">
           <div class="air-box">
-            <div class="k"><span>미세먼지 PM10</span><span class="g-mid">보통</span></div>
-            <div class="v">45<u>µg/m³</u></div>
+            <div class="k"><span>미세먼지 PM10</span><span class="g-good">좋음</span></div>
+            <div class="v">20<u>µg/m³</u></div>
           </div>
           <div class="air-box">
-            <div class="k"><span>초미세먼지 PM2.5</span><span class="g-mid">보통</span></div>
-            <div class="v">18<u>µg/m³</u></div>
+            <div class="k"><span>초미세먼지 PM2.5</span><span class="g-good">좋음</span></div>
+            <div class="v">6<u>µg/m³</u></div>
           </div>
         </div>
 
-        <div class="fc-row" aria-label="내일부터 사흘 예보">
-          <div class="fc"><span class="d">12/1 화</span><span class="e" aria-hidden="true">⛅</span><span class="t">12° <span>· 2°</span></span></div>
-          <div class="fc"><span class="d">12/2 수</span><span class="e" aria-hidden="true">☁️</span><span class="t">11° <span>· 0°</span></span></div>
-          <div class="fc"><span class="d">12/3 목</span><span class="e" aria-hidden="true">🌧️</span><span class="t">13° <span>· 2°</span></span></div>
+        <div class="fc-row" aria-label="오늘부터 사흘 예보">
+          <div class="fc"><span class="d">12/1 화</span><span class="e" aria-hidden="true">⛅</span><span class="t">12° <span>· 3°</span></span></div>
+          <div class="fc"><span class="d">12/2 수</span><span class="e" aria-hidden="true">🌦️</span><span class="t">12° <span>· 2°</span></span></div>
+          <div class="fc"><span class="d">12/3 목</span><span class="e" aria-hidden="true">🌧️</span><span class="t">11° <span>· 2°</span></span></div>
         </div>
 
         <p class="attrib">
           <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">Apple Weather</a>
           ·
           <a href="https://www.airkorea.or.kr/" target="_blank" rel="noopener">AirKorea · 한국환경공단</a>
-          <br>대기질은 운정 측정소(3.2km) 17:00 1시간 수치 기준입니다.
+          <br>대기질은 운정 측정소(3.2km) 17:00 1시간 수치 · 24시간 예보 등급은 보통입니다.
         </p>
       </article>
 
@@ -717,6 +717,18 @@ main::-webkit-scrollbar{display:none}
 
         <div class="sec-sub"><b>채널별 다음 할 일</b><span>체크하면 바로 바뀌어요</span></div>
         <ul class="nextup" id="nextUp"></ul>
+
+        <div class="sec-sub"><b>밀린 확인</b><span>답·수정 기다리는 중</span></div>
+        <ul class="nextup">
+          <li>
+            <span class="nu-ico" style="--tint:#ffe8ef" aria-hidden="true">🐈</span>
+            <span class="nu-body"><b>소피 완화 약 문의</b><small>주치의 답 오면 다음 수순 정리</small></span>
+          </li>
+          <li>
+            <span class="nu-ico" style="--tint:#fff0dc" aria-hidden="true">🏷️</span>
+            <span class="nu-body"><b>G마켓 상품 브랜드 표기</b><small>남은 6건 수정 여부 확인</small></span>
+          </li>
+        </ul>
       </article>
 
     </section>
@@ -728,7 +740,7 @@ main::-webkit-scrollbar{display:none}
         <div class="pg-top">
           <div>
             <h2>오늘의 체크리스트</h2>
-            <p id="pgSub">18개 중 0개 완료</p>
+            <p id="pgSub">19개 중 0개 완료</p>
           </div>
           <button class="ghost" id="resetBtn" type="button">초기화</button>
         </div>
@@ -739,7 +751,7 @@ main::-webkit-scrollbar{display:none}
       <div id="checkGroups" style="display:flex;flex-direction:column;gap:11px"></div>
 
       <p class="tiny">
-        마지막 갱신 2026.11.30 18:05 · 날씨 18:05 관측<br>
+        마지막 갱신 2026.12.01 18:00 · 날씨 18:00 관측<br>
         공개 페이지 — <a href="https://github.com/appmint2010-cloud/Siwoule" target="_blank" rel="noopener">저장소 보기</a> · 실명·연락처·주소는 담지 않았어요
       </p>
 
@@ -803,9 +815,9 @@ main::-webkit-scrollbar{display:none}
       id: "ig", name: "인스타그램", handle: "@woojoo_nyang", emoji: "📸", tint: "#ffe8ef",
       status: "wait",
       items: [
-        { k: "ig-1", t: "퍼스널 브랜딩 초안 2종 검토" },
-        { k: "ig-2", t: "숏폼 모션그래픽 완성본 확인" },
-        { k: "ig-3", t: "수채화 고양이 3마리 4장 원본 확보", s: "카드뉴스·릴스 소스로 사용" }
+        { k: "ig-1", t: "낙서풍 인스타툰 1화 〈현관 앞 세 고양이〉 확인 후 업로드", s: "13.5초 세로 릴스 · 검수 완료" },
+        { k: "ig-2", t: "한·영 병기 버전 확인 후 업로드", s: "자막 겹침 없이 검수 완료" },
+        { k: "ig-3", t: "퍼스널 브랜딩 초안 2종 · 모션그래픽 완성본 검토", s: "이전 대기 항목 유지" }
       ],
       links: [
         { i: "📸", t: "인스타그램 프로필", s: "instagram.com/woojoo_nyang", h: "https://www.instagram.com/woojoo_nyang/" },
@@ -816,8 +828,8 @@ main::-webkit-scrollbar{display:none}
       id: "clip", name: "네이버 클립", handle: "네이버 클립 · 세로 숏폼", emoji: "🎞️", tint: "#e6f2ff",
       status: "wait",
       items: [
-        { k: "yt-3", t: "쇼츠·클립 세로 버전 자막·커버 확인" },
-        { k: "yt-4", t: "업로드 및 설명란 링크", s: "채널 운영 계정으로 단장님이 업로드" }
+        { k: "clip-1", t: "쇼츠·클립 세로 버전 자막·커버 확인" },
+        { k: "clip-2", t: "업로드 및 설명란 링크", s: "채널 운영 계정으로 단장님이 업로드" }
       ],
       links: [
         { i: "🎞️", t: "네이버 클립", s: "clip.naver.com", h: "https://clip.naver.com/" },
@@ -853,11 +865,12 @@ main::-webkit-scrollbar{display:none}
       ]
     },
     {
-      id: "yt", name: "유튜브 쇼츠", handle: "PICKLESODA · 리바이리퍼샵", emoji: "▶️", tint: "#ffe9e6",
+      id: "yt", name: "유튜브 쇼츠", handle: "@picklesoda_kr · PICKLESODA", emoji: "▶️", tint: "#ffe9e6",
       status: "wait",
       items: [
-        { k: "yt-1", t: "오늘 2편 최종 인코딩 확인", s: "거실 TV 인치 선택법 · TV 화면 물티슈 금지" },
-        { k: "yt-2", t: "지난 4편 편집본 정리", s: "HDMI eARC · 화질·세팅 등" }
+        { k: "yt-1", t: "〈벽걸이 vs 스탠드〉 쇼츠 확인 후 업로드", s: "P 로고 캐릭터 · 17초 · 무음" },
+        { k: "yt-2", t: "고정댓글 템플릿 2종 붙여넣기", s: "설명란·고정댓글 문구 준비 완료" },
+        { k: "yt-3", t: "거실 TV 인치 선택법 · 물티슈 금지 2편 업로드", s: "인코딩 완료 · 발행 대기" }
       ],
       links: [
         { i: "▶️", t: "YouTube Studio", s: "studio.youtube.com", h: "https://studio.youtube.com/" },
