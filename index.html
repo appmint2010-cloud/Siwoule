@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-wide>
 <head>
 <meta charset="utf-8">
 <title>시월이 비서실 · 우주 최강 냥이단</title>
@@ -17,9 +17,6 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='18'%20fill='%23ff6a5e'/%3E%3Cpath%20d='M19%2020h26v24'%20fill='none'%20stroke='%23fff'%20stroke-width='7'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23ff6a5e'/%3E%3Cpath%20d='M19%2020h26v24'%20fill='none'%20stroke='%23fff'%20stroke-width='7'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap">
 <style>
 :root{
   --bg:#f6f7fb;
@@ -53,7 +50,7 @@ html,body{height:100%}
 html{-webkit-text-size-adjust:100%}
 body{
   margin:0;
-  font-family:"Noto Sans KR","Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
   color:var(--ink);
   background:
     radial-gradient(58% 40% at 6% 0%, #ffe8e2 0%, rgba(255,232,226,0) 62%),
@@ -533,7 +530,7 @@ main::-webkit-scrollbar{display:none}
 
       <article class="banner">
         <img src="./assets/siwoule_office_banner.gif" alt="노트북으로 일하는 3D 빨간 시월이 캐릭터가 있는 아늑한 비서실" width="720" height="405" loading="eager" decoding="async">
-        <p class="bubble"><b>시월이</b>구름 조금 7도예요, 내일 밤부터 비 소식!</p>
+        <p class="bubble"><b>시월이</b>구름 많고 11도예요, 밤 22시부터 비 소식!</p>
       </article>
 
       <div class="kpi" aria-label="오늘의 요약">
@@ -554,8 +551,8 @@ main::-webkit-scrollbar{display:none}
         </div>
         <div class="kpi-cell is-weather">
           <span class="k">파주 날씨</span>
-          <span class="v"><b>7</b><small>°</small></span>
-          <span class="s">구름 조금</span>
+          <span class="v"><b>11</b><small>°</small></span>
+          <span class="s">구름 많음</span>
         </div>
       </div>
 
@@ -640,40 +637,41 @@ main::-webkit-scrollbar{display:none}
         </div>
 
         <div class="wx-main">
-          <div class="wx-temp">7<sup>°C</sup></div>
+          <div class="wx-temp">11<sup>°C</sup></div>
           <div class="wx-cond">
-            <b>구름 조금</b>
-            <span>체감 6° · 습도 53%</span>
+            <b>구름 많음</b>
+            <span>체감 11° · 습도 55%</span>
           </div>
           <div class="wx-hl">
-            <div><em>최고</em>12°</div>
-            <div><em>최저</em>3°</div>
-            <div><em>강수</em>0%</div>
+            <div><em>최고</em>13°</div>
+            <div><em>최저</em>2°</div>
+            <div><em>강수</em>44%</div>
           </div>
         </div>
 
         <div class="wx-tags">
-          <span class="tag">바람 북서풍 6km/h</span>
+          <span class="tag">바람 동풍 3km/h</span>
           <span class="tag">자외선 0</span>
-          <span class="tag">일출 07:29</span>
+          <span class="tag">일출 07:30</span>
           <span class="tag">일몰 17:14</span>
+          <span class="tag">밤 22시부터 비</span>
         </div>
 
         <div class="air">
           <div class="air-box">
-            <div class="k"><span>미세먼지 PM10</span><span class="g-good">좋음</span></div>
-            <div class="v">20<u>µg/m³</u></div>
+            <div class="k"><span>미세먼지 PM10</span><span class="g-mod">보통</span></div>
+            <div class="v">49<u>µg/m³</u></div>
           </div>
           <div class="air-box">
-            <div class="k"><span>초미세먼지 PM2.5</span><span class="g-good">좋음</span></div>
-            <div class="v">6<u>µg/m³</u></div>
+            <div class="k"><span>초미세먼지 PM2.5</span><span class="g-mod">보통</span></div>
+            <div class="v">27<u>µg/m³</u></div>
           </div>
         </div>
 
         <div class="fc-row" aria-label="오늘부터 사흘 예보">
-          <div class="fc"><span class="d">12/1 화</span><span class="e" aria-hidden="true">⛅</span><span class="t">12° <span>· 3°</span></span></div>
-          <div class="fc"><span class="d">12/2 수</span><span class="e" aria-hidden="true">🌦️</span><span class="t">12° <span>· 2°</span></span></div>
-          <div class="fc"><span class="d">12/3 목</span><span class="e" aria-hidden="true">🌧️</span><span class="t">11° <span>· 2°</span></span></div>
+          <div class="fc"><span class="d">12/2 수</span><span class="e" aria-hidden="true">🌧️</span><span class="t">13° <span>· 2°</span></span></div>
+          <div class="fc"><span class="d">12/3 목</span><span class="e" aria-hidden="true">🌧️</span><span class="t">12° <span>· 2°</span></span></div>
+          <div class="fc"><span class="d">12/4 금</span><span class="e" aria-hidden="true">☀️</span><span class="t">10° <span>· 0°</span></span></div>
         </div>
 
         <p class="attrib">
@@ -751,7 +749,7 @@ main::-webkit-scrollbar{display:none}
       <div id="checkGroups" style="display:flex;flex-direction:column;gap:11px"></div>
 
       <p class="tiny">
-        마지막 갱신 2026.12.01 18:00 · 날씨 18:00 관측<br>
+        마지막 갱신 2026.12.02 18:00 · 날씨 18:00 관측<br>
         공개 페이지 — <a href="https://github.com/appmint2010-cloud/Siwoule" target="_blank" rel="noopener">저장소 보기</a> · 실명·연락처·주소는 담지 않았어요
       </p>
 
@@ -1118,8 +1116,21 @@ main::-webkit-scrollbar{display:none}
   /* ---------- reset ---------- */
   var reset = document.getElementById("resetBtn");
   if (reset){
+    var resetConfirming = false;
+    var resetTimer = null;
     reset.addEventListener("click", function(){
-      if (!window.confirm("체크한 항목을 모두 지울까요?")) return;
+      if (!resetConfirming) {
+        resetConfirming = true;
+        reset.textContent = "진짜 비울까요? (한 번 더 탭)";
+        resetTimer = setTimeout(function(){
+          resetConfirming = false;
+          reset.textContent = "전체 초기화";
+        }, 3000);
+        return;
+      }
+      clearTimeout(resetTimer);
+      resetConfirming = false;
+      reset.textContent = "전체 초기화";
       state = {};
       try { localStorage.removeItem(STORE); } catch (e) {}
       document.querySelectorAll("input[type=checkbox][data-key]").forEach(function(b){ b.checked = false; });
