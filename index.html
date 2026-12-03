@@ -432,8 +432,8 @@ main::-webkit-scrollbar{display:none}
 /* ---------- tab bar ---------- */
 .tabbar{
   flex:0 0 auto;
-  display:grid;grid-template-columns:repeat(3,1fr);gap:5px;
-  padding:7px 12px calc(7px + env(safe-area-inset-bottom));
+  display:grid;grid-template-columns:repeat(5,1fr);gap:4px;
+  padding:7px 8px calc(7px + env(safe-area-inset-bottom));
   background:rgba(255,255,255,.94);
   backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
   border-top:1px solid rgba(236,238,246,.95);
@@ -451,6 +451,108 @@ main::-webkit-scrollbar{display:none}
 .tab.on{color:var(--red-d);background:var(--red-soft)}
 .tab.on .t-ico{filter:none;opacity:1;transform:translateY(-1px)}
 .tab:focus-visible{outline:2px solid var(--violet);outline-offset:-1px}
+
+/* ---------- archive ---------- */
+.arch-bar{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+.arch-inp{
+  flex:1;min-width:0;
+  border:1px solid var(--line);border-radius:14px;
+  background:#fff;padding:10px 13px;
+  font-size:13px;font-weight:600;color:var(--ink);
+  outline:none;font-family:inherit;
+}
+.arch-inp:focus{border-color:var(--red)}
+.arch-chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.arch-chip{
+  appearance:none;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:6px 11px;
+  font-size:11px;font-weight:800;color:#6c7287;cursor:pointer;
+}
+.arch-chip.on{background:var(--red-soft);border-color:rgba(241,76,66,.28);color:var(--red-d)}
+.arch-list{display:flex;flex-direction:column;gap:8px}
+.arch-item{
+  display:flex;align-items:center;gap:10px;width:100%;text-align:left;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:11px 13px;cursor:pointer;font-family:inherit;
+}
+.arch-item:active{transform:scale(.99)}
+.arch-ico{font-size:18px;flex:0 0 auto}
+.arch-meta{flex:1;min-width:0}
+.arch-name{font-size:12.5px;font-weight:800;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.arch-sub{font-size:10.5px;font-weight:600;color:var(--muted);margin-top:2px}
+.arch-cat{
+  flex:0 0 auto;font-size:10px;font-weight:800;
+  padding:3px 8px;border-radius:999px;background:#f4f5fa;color:#5f667c;
+}
+.arch-pre{
+  white-space:pre-wrap;word-break:break-word;
+  user-select:text;-webkit-user-select:text;
+  background:#fafbfe;border:1px solid var(--line2);border-radius:14px;
+  padding:12px;font-size:12px;line-height:1.65;color:var(--ink);
+  max-height:48vh;overflow-y:auto;margin:0 0 12px;
+  font-family:inherit;
+}
+.arch-img{
+  display:block;max-width:100%;max-height:48vh;margin:0 auto 12px;
+  border-radius:14px;border:1px solid var(--line2);object-fit:contain;background:#fafbfe;
+}
+.arch-actions{display:flex;gap:8px}
+.arch-btn{
+  flex:1;appearance:none;border:0;border-radius:14px;padding:12px;
+  font-size:13px;font-weight:900;cursor:pointer;text-align:center;text-decoration:none;
+  font-family:inherit;
+}
+.arch-btn.primary{background:var(--red);color:#fff}
+.arch-btn.ghost{background:#f3f4f9;color:var(--ink)}
+.arch-empty{text-align:center;padding:28px 12px;font-size:12px;font-weight:700;color:var(--muted)}
+
+/* ---------- keywords ---------- */
+.kw-row{
+  display:flex;align-items:flex-start;gap:10px;
+  padding:10px 11px;border-radius:14px;background:#f7f8fc;
+  border:1px solid #eef0f7;cursor:pointer;text-align:left;width:100%;font-family:inherit;
+}
+.kw-row:active{transform:scale(.99);background:#f0f2fa}
+.kw-rank{
+  flex:0 0 22px;height:22px;border-radius:8px;
+  background:#fff;border:1px solid #e6e9f2;
+  display:grid;place-items:center;font-size:11px;font-weight:900;color:var(--ink);
+}
+.kw-rank.top{background:var(--red-soft);color:var(--red);border-color:transparent}
+.kw-body{flex:1;min-width:0}
+.kw-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.kw-title{font-size:13px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.kw-traf{
+  font-size:10px;font-weight:800;padding:2px 6px;border-radius:999px;
+  background:#fff0ec;color:var(--red);
+}
+.kw-news{
+  margin-top:3px;font-size:11px;font-weight:600;color:var(--muted);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.kw-rel-wrap{display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px}
+@media(min-width:600px){.kw-rel-wrap{grid-template-columns:1fr 1fr}}
+.kw-rel-box{background:#f7f8fc;border:1px solid #eef0f7;border-radius:14px;padding:10px 12px}
+.kw-rel-hd{font-size:11px;font-weight:900;color:var(--muted);margin-bottom:7px;display:flex;align-items:center;gap:5px}
+.kw-pills{display:flex;flex-wrap:wrap;gap:6px}
+.kw-pill{
+  appearance:none;border:1px solid #e6e9f2;background:#fff;color:var(--ink);
+  border-radius:999px;padding:5px 10px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.kw-pill:active{background:var(--red-soft);color:var(--red);border-color:var(--red)}
+.kw-refresh{
+  appearance:none;border:1px solid #e6e9f2;background:#fff;color:var(--ink);
+  border-radius:999px;padding:4px 10px;font-size:11px;font-weight:800;cursor:pointer;font-family:inherit;
+}
+.kw-ask-bar{
+  margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--red-soft);
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+}
+.kw-ask-bar span{font-size:12px;font-weight:800;color:var(--ink);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kw-ask-btn{
+  flex:0 0 auto;background:var(--red);color:#fff;text-decoration:none;
+  font-size:11.5px;font-weight:900;padding:6px 11px;border-radius:999px;
+}
 
 /* ---------- bottom sheet ---------- */
 .overlay{
@@ -520,7 +622,7 @@ main::-webkit-scrollbar{display:none}
       <h1>시월이 비서실</h1>
       <p>우주 최강 냥이단</p>
     </div>
-    <span class="live"><i aria-hidden="true"></i>LIVE · <span id="liveDate">11.30</span></span>
+    <span class="live"><i aria-hidden="true"></i>LIVE · <span id="liveDate">12.03</span></span>
   </header>
 
   <main id="main">
@@ -530,7 +632,7 @@ main::-webkit-scrollbar{display:none}
 
       <article class="banner">
         <img src="./assets/siwoule_office_banner.gif" alt="노트북으로 일하는 3D 빨간 시월이 캐릭터가 있는 아늑한 비서실" width="720" height="405" loading="eager" decoding="async">
-        <p class="bubble"><b>시월이</b>구름 많고 11도예요, 밤 22시부터 비 소식!</p>
+        <p class="bubble"><b>시월이</b>맑고 8도예요, 밤엔 0도까지 떨어지니 따뜻하게!</p>
       </article>
 
       <div class="kpi" aria-label="오늘의 요약">
@@ -551,8 +653,8 @@ main::-webkit-scrollbar{display:none}
         </div>
         <div class="kpi-cell is-weather">
           <span class="k">파주 날씨</span>
-          <span class="v"><b>11</b><small>°</small></span>
-          <span class="s">구름 많음</span>
+          <span class="v"><b>8</b><small>°</small></span>
+          <span class="s">맑음 · 밤 0°</span>
         </div>
       </div>
 
@@ -566,42 +668,42 @@ main::-webkit-scrollbar{display:none}
         <button type="button" class="ch-card" data-card="ig" data-open="ig" style="--tint:#ffe8ef" aria-haspopup="dialog">
           <span class="ch-top"><span class="ch-ico" aria-hidden="true">📸</span><span class="badge" data-badge>대기 3</span></span>
           <span class="ch-name">인스타그램</span>
-          <span class="ch-desc">낙서풍 인스타툰 1화 · 한·영 버전 업로드 대기</span>
+          <span class="ch-desc">붕어빵 레오·계란후라이 올리 시안 · 사회생활 2편 편집 대기</span>
           <span class="ch-foot"><span class="ch-count" data-count>0/3</span><span class="ch-more">상세 보기<i>›</i></span></span>
         </button>
 
         <button type="button" class="ch-card" data-card="clip" data-open="clip" style="--tint:#e6f2ff" aria-haspopup="dialog">
           <span class="ch-top"><span class="ch-ico" aria-hidden="true">🎞️</span><span class="badge" data-badge>대기 2</span></span>
           <span class="ch-name">네이버 클립</span>
-          <span class="ch-desc">세로 자막·커버 확인 후 업로드</span>
+          <span class="ch-desc">하얀 새끼고양이 영상 업로드·고정댓글 대기</span>
           <span class="ch-foot"><span class="ch-count" data-count>0/2</span><span class="ch-more">상세 보기<i>›</i></span></span>
         </button>
 
         <button type="button" class="ch-card" data-card="nb" data-open="nb" style="--tint:#e8f9ec" aria-haspopup="dialog">
           <span class="ch-top"><span class="ch-ico" aria-hidden="true">😺</span><span class="badge" data-badge>대기 4</span></span>
           <span class="ch-name">네이버 블로그</span>
-          <span class="ch-desc">임시저장 3편 · 발행만 남았어요</span>
+          <span class="ch-desc">겨울철 노령묘 케어 원고·이미지 완료 · 발행 대기</span>
           <span class="ch-foot"><span class="ch-count" data-count>0/4</span><span class="ch-more">상세 보기<i>›</i></span></span>
         </button>
 
         <button type="button" class="ch-card" data-card="ts" data-open="ts" style="--tint:#fff0dc" aria-haspopup="dialog">
           <span class="ch-top"><span class="ch-ico" aria-hidden="true">✍️</span><span class="badge review" data-badge>재심사</span></span>
           <span class="ch-name">티스토리</span>
-          <span class="ch-desc">애드센스 재심사 4단계 준비</span>
+          <span class="ch-desc">8탄 원고·이미지 완료 · 발행·색인 후 재심사</span>
           <span class="ch-foot"><span class="ch-count" data-count>0/4</span><span class="ch-more">상세 보기<i>›</i></span></span>
         </button>
 
         <button type="button" class="ch-card" data-card="yt" data-open="yt" style="--tint:#ffe9e6" aria-haspopup="dialog">
           <span class="ch-top"><span class="ch-ico" aria-hidden="true">▶️</span><span class="badge" data-badge>대기 2</span></span>
           <span class="ch-name">유튜브 쇼츠</span>
-          <span class="ch-desc">P 로고 쇼츠 · 고정댓글 세팅 대기</span>
+          <span class="ch-desc">녹색 P 캐릭터 쇼츠 게시 · 고정댓글 대기</span>
           <span class="ch-foot"><span class="ch-count" data-count>0/2</span><span class="ch-more">상세 보기<i>›</i></span></span>
         </button>
 
         <button type="button" class="ch-card" data-card="cs" data-open="cs" style="--tint:#efe9ff" aria-haspopup="dialog">
           <span class="ch-top"><span class="ch-ico" aria-hidden="true">🛍️</span><span class="badge" data-badge>대기 3</span></span>
           <span class="ch-name">크리에이터샵</span>
-          <span class="ch-desc">무료배송 22개 개편안 · 등록 대기</span>
+          <span class="ch-desc">무료배송 22개 교체 · 등록 대기</span>
           <span class="ch-foot"><span class="ch-count" data-count>0/3</span><span class="ch-more">상세 보기<i>›</i></span></span>
         </button>
 
@@ -633,45 +735,45 @@ main::-webkit-scrollbar{display:none}
       <article class="card">
         <div class="card-hd">
           <h2><span class="hd-ico" aria-hidden="true">🌤️</span> 파주 동패동</h2>
-          <span class="pill mint">18:00 관측</span>
+          <span class="pill mint">18:03 관측</span>
         </div>
 
         <div class="wx-main">
-          <div class="wx-temp">11<sup>°C</sup></div>
+          <div class="wx-temp">8<sup>°C</sup></div>
           <div class="wx-cond">
-            <b>구름 많음</b>
-            <span>체감 11° · 습도 55%</span>
+            <b>맑음</b>
+            <span>체감 4° · 습도 60%</span>
           </div>
           <div class="wx-hl">
-            <div><em>최고</em>13°</div>
-            <div><em>최저</em>2°</div>
-            <div><em>강수</em>44%</div>
+            <div><em>최고</em>12°</div>
+            <div><em>최저</em>0°</div>
+            <div><em>강수</em>0%</div>
           </div>
         </div>
 
         <div class="wx-tags">
-          <span class="tag">바람 동풍 3km/h</span>
+          <span class="tag">바람 북서풍 12km/h</span>
           <span class="tag">자외선 0</span>
-          <span class="tag">일출 07:30</span>
+          <span class="tag">일출 07:31</span>
           <span class="tag">일몰 17:14</span>
-          <span class="tag">밤 22시부터 비</span>
+          <span class="tag">밤 22~23시 3° → 새벽 0°</span>
         </div>
 
         <div class="air">
           <div class="air-box">
             <div class="k"><span>미세먼지 PM10</span><span class="g-mod">보통</span></div>
-            <div class="v">49<u>µg/m³</u></div>
+            <div class="v">35<u>µg/m³</u></div>
           </div>
           <div class="air-box">
             <div class="k"><span>초미세먼지 PM2.5</span><span class="g-mod">보통</span></div>
-            <div class="v">27<u>µg/m³</u></div>
+            <div class="v">16<u>µg/m³</u></div>
           </div>
         </div>
 
-        <div class="fc-row" aria-label="오늘부터 사흘 예보">
-          <div class="fc"><span class="d">12/2 수</span><span class="e" aria-hidden="true">🌧️</span><span class="t">13° <span>· 2°</span></span></div>
-          <div class="fc"><span class="d">12/3 목</span><span class="e" aria-hidden="true">🌧️</span><span class="t">12° <span>· 2°</span></span></div>
-          <div class="fc"><span class="d">12/4 금</span><span class="e" aria-hidden="true">☀️</span><span class="t">10° <span>· 0°</span></span></div>
+        <div class="fc-row" aria-label="내일부터 사흘 예보">
+          <div class="fc"><span class="d">12/4 금</span><span class="e" aria-hidden="true">⛅</span><span class="t">10° <span>· 0°</span></span></div>
+          <div class="fc"><span class="d">12/5 토</span><span class="e" aria-hidden="true">🌧️</span><span class="t">10° <span>· 5°</span></span></div>
+          <div class="fc"><span class="d">12/6 일</span><span class="e" aria-hidden="true">🌧️</span><span class="t">13° <span>· 8°</span></span></div>
         </div>
 
         <p class="attrib">
@@ -716,7 +818,7 @@ main::-webkit-scrollbar{display:none}
         <div class="sec-sub"><b>채널별 다음 할 일</b><span>체크하면 바로 바뀌어요</span></div>
         <ul class="nextup" id="nextUp"></ul>
 
-        <div class="sec-sub"><b>밀린 확인</b><span>답·수정 기다리는 중</span></div>
+        <div class="sec-sub"><b>밀린 확인</b><span>답·수정·제출 기다리는 중</span></div>
         <ul class="nextup">
           <li>
             <span class="nu-ico" style="--tint:#ffe8ef" aria-hidden="true">🐈</span>
@@ -725,6 +827,10 @@ main::-webkit-scrollbar{display:none}
           <li>
             <span class="nu-ico" style="--tint:#fff0dc" aria-hidden="true">🏷️</span>
             <span class="nu-body"><b>G마켓 상품 브랜드 표기</b><small>남은 6건 수정 여부 확인</small></span>
+          </li>
+          <li>
+            <span class="nu-ico" style="--tint:#e6f2ff" aria-hidden="true">🔎</span>
+            <span class="nu-body"><b>블로그스팟 ?m=1 색인 12건</b><small>주소 목록 전달 완료 · 서치콘솔 제출 대기</small></span>
           </li>
         </ul>
       </article>
@@ -749,9 +855,86 @@ main::-webkit-scrollbar{display:none}
       <div id="checkGroups" style="display:flex;flex-direction:column;gap:11px"></div>
 
       <p class="tiny">
-        마지막 갱신 2026.12.02 18:00 · 날씨 18:00 관측<br>
+        마지막 갱신 2026.12.03 18:03 · 날씨 18:03 관측<br>
         공개 페이지 — <a href="https://github.com/appmint2010-cloud/Siwoule" target="_blank" rel="noopener">저장소 보기</a> · 실명·연락처·주소는 담지 않았어요
       </p>
+
+    </section>
+
+    <!-- ================= KEYWORDS ================= -->
+    <section class="pane" id="pane-keywords" role="tabpanel" aria-label="키워드" hidden>
+
+      <article class="card">
+        <div class="sec-head" style="margin-bottom:10px">
+          <h2>실시간 급상승 키워드</h2>
+          <div style="display:flex;align-items:center;gap:6px">
+            <span class="hint" id="kwTrendTime">불러오는 중</span>
+            <button type="button" class="kw-refresh" id="kwRefresh">새로고침</button>
+          </div>
+        </div>
+        <div class="arch-list" id="kwTrendList">
+          <div class="arch-empty">실시간 트렌드를 불러오는 중이에요...</div>
+        </div>
+      </article>
+
+      <article class="card" id="kwSearchCard">
+        <div class="sec-head" style="margin-bottom:10px">
+          <h2>네이버 · 구글 연관검색어</h2>
+          <span class="hint">실시간 자동완성</span>
+        </div>
+        <div class="arch-bar" style="display:flex;gap:6px">
+          <input type="search" class="arch-inp" id="kwInput" placeholder="🔍 키워드 입력 (예: 고양이, 연말정산, 딸기)" autocomplete="off" style="flex:1">
+          <button type="button" class="kw-refresh" id="kwGo" style="padding:0 14px;background:var(--red);color:#fff;border:0">조회</button>
+        </div>
+        <div class="arch-chips" id="kwPresets" style="margin-bottom:4px">
+          <button type="button" class="arch-chip kw-preset" data-q="고양이">고양이</button>
+          <button type="button" class="arch-chip kw-preset" data-q="연말정산">연말정산</button>
+          <button type="button" class="arch-chip kw-preset" data-q="겨울">겨울</button>
+          <button type="button" class="arch-chip kw-preset" data-q="딸기">딸기</button>
+          <button type="button" class="arch-chip kw-preset" data-q="리퍼TV">리퍼TV</button>
+        </div>
+        <div id="kwAskWrap" hidden>
+          <div class="kw-ask-bar">
+            <span id="kwSelectedText">선택한 키워드</span>
+            <a href="prompt:선택한 키워드로 블로그 글 써줘" class="kw-ask-btn" id="kwAskLink">글 써달라기</a>
+          </div>
+        </div>
+        <div class="kw-rel-wrap" id="kwRelWrap">
+          <div class="kw-rel-box">
+            <div class="kw-rel-hd">🟢 네이버 연관검색어</div>
+            <div class="kw-pills" id="kwNaverList"><span style="font-size:11.5px;color:var(--muted)">위에서 키워드를 입력하거나 눌러보세요</span></div>
+          </div>
+          <div class="kw-rel-box">
+            <div class="kw-rel-hd">🔵 구글 연관검색어</div>
+            <div class="kw-pills" id="kwGoogleList"><span style="font-size:11.5px;color:var(--muted)">위에서 키워드를 입력하거나 눌러보세요</span></div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- ================= ARCHIVE ================= -->
+    <section class="pane" id="pane-archive" role="tabpanel" aria-label="자료함" hidden>
+
+      <article class="card">
+        <div class="sec-head" style="margin-bottom:10px">
+          <h2>자료 보관함</h2>
+          <span class="hint" id="archCount">불러오는 중</span>
+        </div>
+        <div class="arch-bar">
+          <input type="search" class="arch-inp" id="archSearch" placeholder="🔍 파일명·키워드 검색 (예: 부양가족, 겨울, 클립)" autocomplete="off">
+        </div>
+        <div class="arch-chips" id="archChips">
+          <button type="button" class="arch-chip on" data-cat="전체">전체</button>
+          <button type="button" class="arch-chip" data-cat="블로그">블로그</button>
+          <button type="button" class="arch-chip" data-cat="냥이단·인스타">냥이단·인스타</button>
+          <button type="button" class="arch-chip" data-cat="회사(TV)">회사(TV)</button>
+          <button type="button" class="arch-chip" data-cat="텍스트만">텍스트만</button>
+        </div>
+        <div class="arch-list" id="archList">
+          <div class="arch-empty">목록을 불러오는 중이에요...</div>
+        </div>
+      </article>
 
     </section>
 
@@ -767,6 +950,12 @@ main::-webkit-scrollbar{display:none}
     </button>
     <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="pane-check" data-tab="check">
       <span class="t-ico" aria-hidden="true">✅</span><span>체크</span>
+    </button>
+    <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="pane-keywords" data-tab="keywords">
+      <span class="t-ico" aria-hidden="true">🔥</span><span>키워드</span>
+    </button>
+    <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="pane-archive" data-tab="archive">
+      <span class="t-ico" aria-hidden="true">📁</span><span>자료함</span>
     </button>
   </nav>
 </div>
@@ -798,6 +987,23 @@ main::-webkit-scrollbar{display:none}
   </div>
 </aside>
 
+<!-- ================= ARCHIVE SHEET ================= -->
+<div class="overlay" id="archOverlay"></div>
+<aside class="sheet" id="archSheet" role="dialog" aria-modal="true" aria-labelledby="archSheetTitle" hidden>
+  <div class="sheet-hd">
+    <div class="grab" aria-hidden="true"></div>
+    <div class="sheet-title-row">
+      <span class="ch-ico" id="archSheetIco" aria-hidden="true">📄</span>
+      <span class="st">
+        <h2 id="archSheetTitle">파일</h2>
+        <p id="archSheetSub"></p>
+      </span>
+      <button type="button" class="xbtn" id="archSheetClose" aria-label="닫기">✕</button>
+    </div>
+  </div>
+  <div class="sheet-body" id="archSheetBody"></div>
+</aside>
+
 <script>
 (function(){
   "use strict";
@@ -813,9 +1019,9 @@ main::-webkit-scrollbar{display:none}
       id: "ig", name: "인스타그램", handle: "@woojoo_nyang", emoji: "📸", tint: "#ffe8ef",
       status: "wait",
       items: [
-        { k: "ig-1", t: "낙서풍 인스타툰 1화 〈현관 앞 세 고양이〉 확인 후 업로드", s: "13.5초 세로 릴스 · 검수 완료" },
-        { k: "ig-2", t: "한·영 병기 버전 확인 후 업로드", s: "자막 겹침 없이 검수 완료" },
-        { k: "ig-3", t: "퍼스널 브랜딩 초안 2종 · 모션그래픽 완성본 검토", s: "이전 대기 항목 유지" }
+        { k: "ig-1", t: "붕어빵 레오 · 계란후라이 올리 릴스 제작", s: "시안·가사 전달 완료" },
+        { k: "ig-2", t: "사회생활 고양이 2편 분리 편집 여부 결정", s: "1편이 재미없다는 평 · 나눠 올릴지 대기" },
+        { k: "ig-3", t: "다음 실사풍 릴스 소재 확정", s: "정지 슬라이드쇼는 쓰지 않기" }
       ],
       links: [
         { i: "📸", t: "인스타그램 프로필", s: "instagram.com/woojoo_nyang", h: "https://www.instagram.com/woojoo_nyang/" },
@@ -826,8 +1032,8 @@ main::-webkit-scrollbar{display:none}
       id: "clip", name: "네이버 클립", handle: "네이버 클립 · 세로 숏폼", emoji: "🎞️", tint: "#e6f2ff",
       status: "wait",
       items: [
-        { k: "clip-1", t: "쇼츠·클립 세로 버전 자막·커버 확인" },
-        { k: "clip-2", t: "업로드 및 설명란 링크", s: "채널 운영 계정으로 단장님이 업로드" }
+        { k: "clip-1", t: "하얀 새끼고양이 클립 자막·커버 확인", s: "세로 버전 검수" },
+        { k: "clip-2", t: "업로드 후 설명란 링크", s: "채널 운영 계정으로 단장님이 업로드" }
       ],
       links: [
         { i: "🎞️", t: "네이버 클립", s: "clip.naver.com", h: "https://clip.naver.com/" },
@@ -838,7 +1044,7 @@ main::-webkit-scrollbar{display:none}
       id: "nb", name: "네이버 블로그", handle: "appmango · 우주 최강 냥이단", emoji: "😺", tint: "#e8f9ec",
       status: "wait",
       items: [
-        { k: "nb-1", t: "겨울철 냥이 실내 온도·습도 케어 글", s: "4,451자 · 수채화·일상 스냅 3장 반영 완료" },
+        { k: "nb-1", t: "겨울철 노령묘 체온·가습기 케어 글 발행", s: "원고·이미지 노션 정리 완료" },
         { k: "nb-2", t: "겨울 보일러 외출모드·결로 글", s: "5분할 이미지 반영 완료" },
         { k: "nb-3", t: "TV 음소거 · 거실 2인 이미지 반영" },
         { k: "nb-4", t: "임시저장 3편 → 발행", s: "발행 버튼은 단장님 몫" }
@@ -852,10 +1058,10 @@ main::-webkit-scrollbar{display:none}
       id: "ts", name: "티스토리", handle: "appmint1.com · 애드센스", emoji: "✍️", tint: "#fff0dc",
       status: "review",
       items: [
-        { k: "ts-1", t: "초안 8편 완성 확인", s: "보일러 외출모드 · 월세 세액공제 · 연금저축 · IRP · 신용카드 · 8탄 연말정산 부양가족 인적공제" },
+        { k: "ts-1", t: "8탄 연말정산 부양가족 인적공제 글 발행", s: "원고·이미지 노션 정리 완료" },
         { k: "ts-2", t: "800px 이미지 본문 배치 확인", s: "8탄 일상 스냅 2장 추가 · 용량·깨짐 점검" },
         { k: "ts-3", t: "1,000자 미만 옛 글 4개 비공개 정리", s: "애드센스 재심사 전 필수" },
-        { k: "ts-4", t: "재심사 요청 버튼 누르기", s: "제출은 단장님 손으로" }
+        { k: "ts-4", t: "재심사 요청 버튼 누르기", s: "발행·색인 후 제출은 단장님 손으로" }
       ],
       links: [
         { i: "✍️", t: "티스토리 블로그", s: "appmint1.com", h: "https://appmint1.com" },
@@ -866,9 +1072,9 @@ main::-webkit-scrollbar{display:none}
       id: "yt", name: "유튜브 쇼츠", handle: "@picklesoda_kr · PICKLESODA", emoji: "▶️", tint: "#ffe9e6",
       status: "wait",
       items: [
-        { k: "yt-1", t: "〈벽걸이 vs 스탠드〉 쇼츠 확인 후 업로드", s: "P 로고 캐릭터 · 17초 · 무음" },
-        { k: "yt-2", t: "고정댓글 템플릿 2종 붙여넣기", s: "설명란·고정댓글 문구 준비 완료" },
-        { k: "yt-3", t: "거실 TV 인치 선택법 · 물티슈 금지 2편 업로드", s: "인코딩 완료 · 발행 대기" }
+        { k: "yt-1", t: "〈녹색 P 캐릭터〉 쇼츠 게시", s: "PICKLESODA 캐릭터 · 무음 · 완성" },
+        { k: "yt-2", t: "고정댓글 템플릿 붙여넣기", s: "설명란·고정댓글 문구 준비 완료" },
+        { k: "yt-3", t: "하얀 새끼고양이 영상 게시", s: "인코딩 완료 · 발행 대기" }
       ],
       links: [
         { i: "▶️", t: "YouTube Studio", s: "studio.youtube.com", h: "https://studio.youtube.com/" },
@@ -1038,7 +1244,9 @@ main::-webkit-scrollbar{display:none}
   var panes = {
     home: document.getElementById("pane-home"),
     plan: document.getElementById("pane-plan"),
-    check: document.getElementById("pane-check")
+    check: document.getElementById("pane-check"),
+    keywords: document.getElementById("pane-keywords"),
+    archive: document.getElementById("pane-archive")
   };
   var mainEl = document.getElementById("main");
 
@@ -1150,10 +1358,304 @@ main::-webkit-scrollbar{display:none}
     if (el) el.textContent = t.m + "." + (t.d < 10 ? "0" : "") + t.d;
   }
 
+  /* ---------- archive ---------- */
+  var archItems = [];
+  var archLoaded = false;
+  var archCat = "전체";
+  var archQuery = "";
+  var archListEl = document.getElementById("archList");
+  var archCountEl = document.getElementById("archCount");
+  var archSearchEl = document.getElementById("archSearch");
+  var archOverlay = document.getElementById("archOverlay");
+  var archSheet = document.getElementById("archSheet");
+  var archSheetBody = document.getElementById("archSheetBody");
+  var archSheetTitle = document.getElementById("archSheetTitle");
+  var archSheetSub = document.getElementById("archSheetSub");
+  var archSheetIco = document.getElementById("archSheetIco");
+
+  function fmtSize(b){
+    if (b < 1024) return b + "B";
+    if (b < 1024*1024) return Math.round(b/1024) + "KB";
+    return (b/(1024*1024)).toFixed(1) + "MB";
+  }
+
+  function kindIco(k){
+    return k === "text" ? "📝" : k === "image" ? "🖼️" : "🎬";
+  }
+
+  function renderArchive(){
+    if (!archListEl) return;
+    var q = archQuery.trim().toLowerCase();
+    var filtered = archItems.filter(function(it){
+      if (archCat === "텍스트만" && it.kind !== "text") return false;
+      else if (archCat !== "전체" && archCat !== "텍스트만" && it.cat !== archCat) return false;
+      if (q && it.name.toLowerCase().indexOf(q) === -1 && it.cat.toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+    if (archCountEl) archCountEl.textContent = filtered.length + "개";
+    if (!filtered.length){
+      archListEl.innerHTML = '<div class="arch-empty">일치하는 파일이 없어요.</div>';
+      return;
+    }
+    archListEl.innerHTML = "";
+    filtered.forEach(function(it){
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "arch-item";
+      btn.innerHTML = '<span class="arch-ico">' + kindIco(it.kind) + '</span>' +
+        '<span class="arch-meta"><div class="arch-name"></div><div class="arch-sub"></div></span>' +
+        '<span class="arch-cat"></span>';
+      btn.querySelector(".arch-name").textContent = it.name;
+      btn.querySelector(".arch-sub").textContent = it.date + " · " + fmtSize(it.size);
+      btn.querySelector(".arch-cat").textContent = it.cat;
+      btn.addEventListener("click", function(){ openArchItem(it); });
+      archListEl.appendChild(btn);
+    });
+  }
+
+  function closeArchSheet(){
+    if (!archSheet) return;
+    archOverlay.classList.remove("open");
+    archSheet.classList.remove("open");
+    setTimeout(function(){ archSheet.hidden = true; }, 220);
+  }
+
+  function selectAllPre(pre, btn){
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(pre);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      var copied = false;
+      try { copied = document.execCommand("copy"); } catch (e) {}
+      var orig = btn.textContent;
+      btn.textContent = copied ? "복사 완료!" : "전체 선택됨 (복사 누르세요)";
+      setTimeout(function(){ btn.textContent = orig; }, 1800);
+    } catch (e) {}
+  }
+
+  function openArchItem(it){
+    archSheetIco.textContent = kindIco(it.kind);
+    archSheetTitle.textContent = it.name;
+    archSheetSub.textContent = it.cat + " · " + it.date + " · " + fmtSize(it.size);
+    archSheetBody.innerHTML = '<div class="arch-empty">불러오는 중...</div>';
+    archSheet.hidden = false;
+    requestAnimationFrame(function(){
+      archOverlay.classList.add("open");
+      archSheet.classList.add("open");
+    });
+    var enc = encodeURIComponent(it.name);
+    if (it.kind === "text"){
+      fetch("api/archive/text?name=" + enc).then(function(r){ return r.json(); }).then(function(d){
+        archSheetBody.innerHTML = "";
+        var pre = document.createElement("pre");
+        pre.className = "arch-pre";
+        pre.textContent = d.text || "";
+        var acts = document.createElement("div");
+        acts.className = "arch-actions";
+        var cpBtn = document.createElement("button");
+        cpBtn.type = "button";
+        cpBtn.className = "arch-btn primary";
+        cpBtn.textContent = "전체 선택 · 복사";
+        cpBtn.addEventListener("click", function(){ selectAllPre(pre, cpBtn); });
+        var dlA = document.createElement("a");
+        dlA.className = "arch-btn ghost";
+        dlA.href = "api/archive/file?name=" + enc + "&dl=1";
+        dlA.download = it.name;
+        dlA.textContent = "파일 저장";
+        acts.appendChild(cpBtn);
+        acts.appendChild(dlA);
+        archSheetBody.appendChild(pre);
+        archSheetBody.appendChild(acts);
+      }).catch(function(){
+        archSheetBody.innerHTML = '<div class="arch-empty">내용을 불러오지 못했어요.</div>';
+      });
+    } else if (it.kind === "image"){
+      archSheetBody.innerHTML = "";
+      var img = document.createElement("img");
+      img.className = "arch-img";
+      img.src = "api/archive/file?name=" + enc;
+      img.alt = it.name;
+      var acts = document.createElement("div");
+      acts.className = "arch-actions";
+      var dlA = document.createElement("a");
+      dlA.className = "arch-btn primary";
+      dlA.href = "api/archive/file?name=" + enc + "&dl=1";
+      dlA.download = it.name;
+      dlA.textContent = "이미지 저장";
+      acts.appendChild(dlA);
+      archSheetBody.appendChild(img);
+      archSheetBody.appendChild(acts);
+    } else {
+      archSheetBody.innerHTML = '<div class="arch-empty">영상 파일은 채팅 또는 보관함 미디어 탭에서 확인·저장하실 수 있어요.</div>';
+    }
+  }
+
+  function loadArchive(){
+    if (archLoaded) return;
+    fetch("api/archive").then(function(r){
+      if (!r.ok) throw new Error("no_api");
+      return r.json();
+    }).then(function(d){
+      archLoaded = true;
+      archItems = d.items || [];
+      renderArchive();
+    }).catch(function(){
+      if (archCountEl) archCountEl.textContent = "앱 전용";
+      if (archListEl) archListEl.innerHTML = '<div class="arch-empty">자료 보관함 검색·복사는 피클 앱 안의 비서실 미니앱에서 이용할 수 있어요.</div>';
+    });
+  }
+
+  if (archSearchEl){
+    archSearchEl.addEventListener("input", function(){
+      archQuery = archSearchEl.value || "";
+      renderArchive();
+    });
+  }
+  document.querySelectorAll(".arch-chip").forEach(function(c){
+    c.addEventListener("click", function(){
+      document.querySelectorAll(".arch-chip").forEach(function(x){ x.classList.remove("on"); });
+      c.classList.add("on");
+      archCat = c.dataset.cat;
+      renderArchive();
+    });
+  });
+  if (archOverlay) archOverlay.addEventListener("click", closeArchSheet);
+  var archCloseBtn = document.getElementById("archSheetClose");
+  if (archCloseBtn) archCloseBtn.addEventListener("click", closeArchSheet);
+
+  /* ---------- keywords ---------- */
+  function esc(s){
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+  var kwLoaded = false;
+  var kwTrendListEl = document.getElementById("kwTrendList");
+  var kwTrendTimeEl = document.getElementById("kwTrendTime");
+  var kwInputEl = document.getElementById("kwInput");
+  var kwGoBtn = document.getElementById("kwGo");
+  var kwRefreshBtn = document.getElementById("kwRefresh");
+  var kwNaverEl = document.getElementById("kwNaverList");
+  var kwGoogleEl = document.getElementById("kwGoogleList");
+  var kwAskWrap = document.getElementById("kwAskWrap");
+  var kwSelectedText = document.getElementById("kwSelectedText");
+
+  function selectKeyword(kw){
+    if (!kw) return;
+    if (kwAskWrap && kwSelectedText){
+      kwSelectedText.textContent = "선택: " + kw;
+      kwAskWrap.hidden = false;
+    }
+    try { localStorage.setItem("siwoule_selected_kw", kw); } catch (e) {}
+  }
+
+  function fetchRelated(q){
+    q = (q || "").trim();
+    if (!q) return;
+    if (kwInputEl) kwInputEl.value = q;
+    selectKeyword(q);
+    if (kwNaverEl) kwNaverEl.innerHTML = '<span style="font-size:11.5px;color:var(--muted)">불러오는 중...</span>';
+    if (kwGoogleEl) kwGoogleEl.innerHTML = '<span style="font-size:11.5px;color:var(--muted)">불러오는 중...</span>';
+    fetch("api/keywords/related?q=" + encodeURIComponent(q)).then(function(r){
+      if (!r.ok) throw new Error("err");
+      return r.json();
+    }).then(function(d){
+      var nv = d.naver || [];
+      var gg = d.google || [];
+      if (kwNaverEl) kwNaverEl.innerHTML = nv.length
+        ? nv.map(function(k){ return '<button type="button" class="kw-pill" data-kw="' + esc(k) + '">' + esc(k) + '</button>'; }).join("")
+        : '<span style="font-size:11.5px;color:var(--muted)">연관검색어가 없어요</span>';
+      if (kwGoogleEl) kwGoogleEl.innerHTML = gg.length
+        ? gg.map(function(k){ return '<button type="button" class="kw-pill" data-kw="' + esc(k) + '">' + esc(k) + '</button>'; }).join("")
+        : '<span style="font-size:11.5px;color:var(--muted)">연관검색어가 없어요</span>';
+    }).catch(function(){
+      if (kwNaverEl) kwNaverEl.innerHTML = '<span style="font-size:11.5px;color:var(--muted)">앱 안 미니앱에서만 조회돼요</span>';
+      if (kwGoogleEl) kwGoogleEl.innerHTML = '<span style="font-size:11.5px;color:var(--muted)">앱 안 미니앱에서만 조회돼요</span>';
+    });
+  }
+
+  function renderTrends(list, label){
+    if (!list || !list.length){
+      if (kwTrendListEl) kwTrendListEl.innerHTML = '<div class="arch-empty">실시간 키워드를 불러오지 못했어요. 새로고침해 보세요.</div>';
+      return;
+    }
+    if (kwTrendTimeEl && label) kwTrendTimeEl.textContent = label;
+    if (kwTrendListEl){
+      kwTrendListEl.innerHTML = list.map(function(it, idx){
+        var n = idx + 1;
+        return '<button type="button" class="kw-row" data-trend="' + esc(it.keyword) + '">' +
+          '<span class="kw-rank' + (n <= 3 ? ' top' : '') + '">' + n + '</span>' +
+          '<span class="kw-body">' +
+            '<span class="kw-top"><span class="kw-title">' + esc(it.keyword) + '</span>' +
+            (it.traffic ? '<span class="kw-traf">' + esc(it.traffic) + '</span>' : '') + '</span>' +
+            (it.news ? '<div class="kw-news">' + esc(it.news) + '</div>' : '') +
+          '</span></button>';
+      }).join("");
+    }
+  }
+
+  function loadKeywords(force){
+    if (!force && window.initialData && window.initialData.trends && window.initialData.trends.length && !kwLoaded){
+      kwLoaded = true;
+      renderTrends(window.initialData.trends, "방금 기준");
+      return;
+    }
+    if (kwLoaded && !force) return;
+    if (kwTrendTimeEl) kwTrendTimeEl.textContent = "불러오는 중";
+    if (force && kwTrendListEl) kwTrendListEl.innerHTML = '<div class="arch-empty">실시간 트렌드를 불러오는 중이에요...</div>';
+    fetch("api/keywords").then(function(r){
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function(d){
+      kwLoaded = true;
+      renderTrends(d.trends || [], (d.updated || "방금") + " 기준");
+    }).catch(function(err){
+      if (kwTrendTimeEl) kwTrendTimeEl.textContent = "오류";
+      if (kwTrendListEl) kwTrendListEl.innerHTML = '<div class="arch-empty">불러오기 실패: ' + esc(err && err.message ? err.message : "앱 전용") + '</div>';
+    });
+  }
+
+  if (kwGoBtn) kwGoBtn.addEventListener("click", function(){ fetchRelated(kwInputEl ? kwInputEl.value : ""); });
+  if (kwInputEl) kwInputEl.addEventListener("keydown", function(e){ if (e.key === "Enter"){ e.preventDefault(); fetchRelated(kwInputEl.value); } });
+  if (kwRefreshBtn) kwRefreshBtn.addEventListener("click", function(){ loadKeywords(true); });
+  document.querySelectorAll(".kw-preset").forEach(function(btn){
+    btn.addEventListener("click", function(){ fetchRelated(btn.dataset.q); });
+  });
+  if (kwTrendListEl){
+    kwTrendListEl.addEventListener("click", function(e){
+      var row = e.target.closest(".kw-row");
+      if (row){
+        fetchRelated(row.dataset.trend);
+        var sc = document.getElementById("kwSearchCard");
+        if (sc) sc.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+  }
+  var kwRelWrapEl = document.getElementById("kwRelWrap");
+  if (kwRelWrapEl){
+    kwRelWrapEl.addEventListener("click", function(e){
+      var pill = e.target.closest(".kw-pill");
+      if (pill) selectKeyword(pill.dataset.kw);
+    });
+  }
+
+  tabs.forEach(function(b){
+    b.addEventListener("click", function(){
+      if (b.dataset.tab === "archive") loadArchive();
+      if (b.dataset.tab === "keywords") loadKeywords(false);
+    });
+  });
+
   /* ---------- boot ---------- */
   buildGroups();
   render();
   paintLive();
+  loadKeywords(false);
   setInterval(paintLive, 60000);
   document.addEventListener("visibilitychange", function(){
     if (!document.hidden){ paintLive(); render(); }
