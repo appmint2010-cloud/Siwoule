@@ -1615,8 +1615,12 @@ main::-webkit-scrollbar{display:none}
       kwLoaded = true;
       renderTrends(d.trends || [], (d.updated || "방금") + " 기준");
     }).catch(function(err){
-      if (kwTrendTimeEl) kwTrendTimeEl.textContent = "오류";
-      if (kwTrendListEl) kwTrendListEl.innerHTML = '<div class="arch-empty">불러오기 실패: ' + esc(err && err.message ? err.message : "앱 전용") + '</div>';
+      var msg = err && err.message ? err.message : "";
+      var appOnly = msg.indexOf("404") !== -1;
+      if (kwTrendTimeEl) kwTrendTimeEl.textContent = appOnly ? "앱 전용" : "오류";
+      if (kwTrendListEl) kwTrendListEl.innerHTML = '<div class="arch-empty">' + (appOnly
+        ? "실시간 트렌드는 피클 앱 안의 비서실 미니앱에서 볼 수 있어요."
+        : "불러오기 실패: " + esc(msg || "잠시 후 새로고침해 주세요")) + '</div>';
     });
   }
 
