@@ -504,6 +504,9 @@ main::-webkit-scrollbar{display:none}
 }
 .arch-btn.primary{background:var(--red);color:#fff}
 .arch-btn.ghost{background:#f3f4f9;color:var(--ink)}
+.arch-btn.danger{background:#fff0f0;color:#d63031;border:1px solid #ffd8d8}
+.arch-del-row{display:flex;gap:8px;margin-top:8px;align-items:center}
+.arch-del-msg{flex:1;font-size:12px;font-weight:800;color:#d63031}
 .arch-empty{text-align:center;padding:28px 12px;font-size:12px;font-weight:700;color:var(--muted)}
 
 /* ---------- keywords ---------- */
@@ -622,7 +625,7 @@ main::-webkit-scrollbar{display:none}
       <h1>시월이 비서실</h1>
       <p>우주 최강 냥이단</p>
     </div>
-    <span class="live"><i aria-hidden="true"></i>LIVE · <span id="liveDate">12.03</span></span>
+    <span class="live"><i aria-hidden="true"></i>LIVE · <span id="liveDate">12.04</span></span>
   </header>
 
   <main id="main">
@@ -632,7 +635,7 @@ main::-webkit-scrollbar{display:none}
 
       <article class="banner">
         <img src="./assets/siwoule_office_banner.gif" alt="노트북으로 일하는 3D 빨간 시월이 캐릭터가 있는 아늑한 비서실" width="720" height="405" loading="eager" decoding="async">
-        <p class="bubble"><b>시월이</b>맑고 8도예요, 밤엔 0도까지 떨어지니 따뜻하게!</p>
+        <p class="bubble"><b>시월이</b>구름 조금 7도예요, 내일 오전 11시부터 비 온대요!</p>
       </article>
 
       <div class="kpi" aria-label="오늘의 요약">
@@ -653,8 +656,8 @@ main::-webkit-scrollbar{display:none}
         </div>
         <div class="kpi-cell is-weather">
           <span class="k">파주 날씨</span>
-          <span class="v"><b>8</b><small>°</small></span>
-          <span class="s">맑음 · 밤 0°</span>
+          <span class="v"><b>7</b><small>°</small></span>
+          <span class="s">구름 조금 · 내일 비</span>
         </div>
       </div>
 
@@ -668,7 +671,7 @@ main::-webkit-scrollbar{display:none}
         <button type="button" class="ch-card" data-card="ig" data-open="ig" style="--tint:#ffe8ef" aria-haspopup="dialog">
           <span class="ch-top"><span class="ch-ico" aria-hidden="true">📸</span><span class="badge" data-badge>대기 3</span></span>
           <span class="ch-name">인스타그램</span>
-          <span class="ch-desc">붕어빵 레오·계란후라이 올리 시안 · 사회생활 2편 편집 대기</span>
+          <span class="ch-desc">서사형 릴스 4종 포맷 선택 · 붕어빵 음원 대기</span>
           <span class="ch-foot"><span class="ch-count" data-count>0/3</span><span class="ch-more">상세 보기<i>›</i></span></span>
         </button>
 
@@ -682,14 +685,14 @@ main::-webkit-scrollbar{display:none}
         <button type="button" class="ch-card" data-card="nb" data-open="nb" style="--tint:#e8f9ec" aria-haspopup="dialog">
           <span class="ch-top"><span class="ch-ico" aria-hidden="true">😺</span><span class="badge" data-badge>대기 4</span></span>
           <span class="ch-name">네이버 블로그</span>
-          <span class="ch-desc">겨울철 노령묘 케어 원고·이미지 완료 · 발행 대기</span>
+          <span class="ch-desc">전기장판·저온화상 원고 완료 · 발행 대기</span>
           <span class="ch-foot"><span class="ch-count" data-count>0/4</span><span class="ch-more">상세 보기<i>›</i></span></span>
         </button>
 
         <button type="button" class="ch-card" data-card="ts" data-open="ts" style="--tint:#fff0dc" aria-haspopup="dialog">
           <span class="ch-top"><span class="ch-ico" aria-hidden="true">✍️</span><span class="badge review" data-badge>재심사</span></span>
           <span class="ch-name">티스토리</span>
-          <span class="ch-desc">8탄 원고·이미지 완료 · 발행·색인 후 재심사</span>
+          <span class="ch-desc">9탄 종부세 원고 완료 · 10편까지 1편 남음</span>
           <span class="ch-foot"><span class="ch-count" data-count>0/4</span><span class="ch-more">상세 보기<i>›</i></span></span>
         </button>
 
@@ -735,38 +738,39 @@ main::-webkit-scrollbar{display:none}
       <article class="card">
         <div class="card-hd">
           <h2><span class="hd-ico" aria-hidden="true">🌤️</span> 파주 동패동</h2>
-          <span class="pill mint">18:03 관측</span>
+          <span class="pill mint">18:02 관측</span>
         </div>
 
         <div class="wx-main">
-          <div class="wx-temp">8<sup>°C</sup></div>
+          <div class="wx-temp">7<sup>°C</sup></div>
           <div class="wx-cond">
-            <b>맑음</b>
-            <span>체감 4° · 습도 60%</span>
+            <b>구름 조금</b>
+            <span>체감 6° · 습도 76%</span>
           </div>
           <div class="wx-hl">
-            <div><em>최고</em>12°</div>
+            <div><em>최고</em>10°</div>
             <div><em>최저</em>0°</div>
             <div><em>강수</em>0%</div>
           </div>
         </div>
 
         <div class="wx-tags">
-          <span class="tag">바람 북서풍 12km/h</span>
+          <span class="tag">바람 남서풍 6km/h</span>
           <span class="tag">자외선 0</span>
-          <span class="tag">일출 07:31</span>
+          <span class="tag">일출 07:32</span>
           <span class="tag">일몰 17:14</span>
-          <span class="tag">밤 22~23시 3° → 새벽 0°</span>
+          <span class="tag">밤 21~23시 6° → 새벽 5°</span>
+          <span class="tag">내일 11시~ 비 · 오후 강함</span>
         </div>
 
         <div class="air">
           <div class="air-box">
-            <div class="k"><span>미세먼지 PM10</span><span class="g-mod">보통</span></div>
-            <div class="v">35<u>µg/m³</u></div>
+            <div class="k"><span>미세먼지 PM10</span><span class="g-good">좋음</span></div>
+            <div class="v">30<u>µg/m³</u></div>
           </div>
           <div class="air-box">
             <div class="k"><span>초미세먼지 PM2.5</span><span class="g-mod">보통</span></div>
-            <div class="v">16<u>µg/m³</u></div>
+            <div class="v">22<u>µg/m³</u></div>
           </div>
         </div>
 
@@ -855,7 +859,7 @@ main::-webkit-scrollbar{display:none}
       <div id="checkGroups" style="display:flex;flex-direction:column;gap:11px"></div>
 
       <p class="tiny">
-        마지막 갱신 2026.12.03 18:03 · 날씨 18:03 관측<br>
+        마지막 갱신 2026.12.04 18:02 · 날씨 18:02 관측<br>
         공개 페이지 — <a href="https://github.com/appmint2010-cloud/Siwoule" target="_blank" rel="noopener">저장소 보기</a> · 실명·연락처·주소는 담지 않았어요
       </p>
 
@@ -928,7 +932,6 @@ main::-webkit-scrollbar{display:none}
           <button type="button" class="arch-chip on" data-cat="전체">전체</button>
           <button type="button" class="arch-chip" data-cat="블로그">블로그</button>
           <button type="button" class="arch-chip" data-cat="냥이단·인스타">냥이단·인스타</button>
-          <button type="button" class="arch-chip" data-cat="회사(TV)">회사(TV)</button>
           <button type="button" class="arch-chip" data-cat="텍스트만">텍스트만</button>
         </div>
         <div class="arch-list" id="archList">
@@ -1019,9 +1022,9 @@ main::-webkit-scrollbar{display:none}
       id: "ig", name: "인스타그램", handle: "@woojoo_nyang", emoji: "📸", tint: "#ffe8ef",
       status: "wait",
       items: [
-        { k: "ig-1", t: "붕어빵 레오 · 계란후라이 올리 릴스 제작", s: "시안·가사 전달 완료" },
-        { k: "ig-2", t: "사회생활 고양이 2편 분리 편집 여부 결정", s: "1편이 재미없다는 평 · 나눠 올릴지 대기" },
-        { k: "ig-3", t: "다음 실사풍 릴스 소재 확정", s: "정지 슬라이드쇼는 쓰지 않기" }
+        { k: "ig-1", t: "서사형 20~30초 릴스 포맷 4종 중 선택", s: "도어락 시트콤 · 3컷 드라마 · DIY · 미니어처" },
+        { k: "ig-2", t: "붕어빵 레오 · 계란빵 릴스 음원·영상 합성", s: "가사·Suno 프롬프트 전달 · 음원/영상 대기" },
+        { k: "ig-3", t: "사회생활 고양이 2편 분리 편집 여부 결정", s: "1편 반응 아쉬움 · 나눠 올릴지 대기" }
       ],
       links: [
         { i: "📸", t: "인스타그램 프로필", s: "instagram.com/woojoo_nyang", h: "https://www.instagram.com/woojoo_nyang/" },
@@ -1044,10 +1047,10 @@ main::-webkit-scrollbar{display:none}
       id: "nb", name: "네이버 블로그", handle: "appmango · 우주 최강 냥이단", emoji: "😺", tint: "#e8f9ec",
       status: "wait",
       items: [
-        { k: "nb-1", t: "겨울철 노령묘 체온·가습기 케어 글 발행", s: "원고·이미지 노션 정리 완료" },
-        { k: "nb-2", t: "겨울 보일러 외출모드·결로 글", s: "5분할 이미지 반영 완료" },
-        { k: "nb-3", t: "TV 음소거 · 거실 2인 이미지 반영" },
-        { k: "nb-4", t: "임시저장 3편 → 발행", s: "발행 버튼은 단장님 몫" }
+        { k: "nb-1", t: "고양이 전기장판 · 저온화상 글 발행", s: "4,518자 · 이미지 4장 완료" },
+        { k: "nb-2", t: "겨울철 노령묘 체온·가습기 케어 글 발행", s: "원고·이미지 노션 정리 완료" },
+        { k: "nb-3", t: "겨울 보일러 외출모드·결로 글 발행", s: "5분할 이미지 반영 완료" },
+        { k: "nb-4", t: "임시저장 원고 발행", s: "발행 버튼은 단장님 몫" }
       ],
       links: [
         { i: "🐈", t: "네이버 블로그", s: "blog.naver.com/appmango", h: "https://blog.naver.com/appmango" },
@@ -1058,10 +1061,10 @@ main::-webkit-scrollbar{display:none}
       id: "ts", name: "티스토리", handle: "appmint1.com · 애드센스", emoji: "✍️", tint: "#fff0dc",
       status: "review",
       items: [
-        { k: "ts-1", t: "8탄 연말정산 부양가족 인적공제 글 발행", s: "원고·이미지 노션 정리 완료" },
-        { k: "ts-2", t: "800px 이미지 본문 배치 확인", s: "8탄 일상 스냅 2장 추가 · 용량·깨짐 점검" },
-        { k: "ts-3", t: "1,000자 미만 옛 글 4개 비공개 정리", s: "애드센스 재심사 전 필수" },
-        { k: "ts-4", t: "재심사 요청 버튼 누르기", s: "발행·색인 후 제출은 단장님 손으로" }
+        { k: "ts-1", t: "9탄 종부세 분납·납부유예 글 발행", s: "5,695자 · 800px 이미지 4장 완료" },
+        { k: "ts-2", t: "12/12 납부유예 · 12/15 분납 마감 전 발행", s: "마감 임박 · 키워드 수요 몰리는 시기" },
+        { k: "ts-3", t: "10편 목표까지 1편 더 쓰기", s: "애드센스 재심사 요건 · 지금 9편 준비 완료" },
+        { k: "ts-4", t: "1,000자 미만 옛 글 4개 비공개 + 재심사 요청", s: "발행·색인 후 제출은 단장님 손으로" }
       ],
       links: [
         { i: "✍️", t: "티스토리 블로그", s: "appmint1.com", h: "https://appmint1.com" },
@@ -1413,11 +1416,20 @@ main::-webkit-scrollbar{display:none}
     });
   }
 
+  var activeBlobUrl = null;
+  function clearBlobUrl(){
+    if (activeBlobUrl){
+      try { URL.revokeObjectURL(activeBlobUrl); } catch (e) {}
+      activeBlobUrl = null;
+    }
+  }
+
   function closeArchSheet(){
     if (!archSheet) return;
-    archOverlay.classList.remove("open");
-    archSheet.classList.remove("open");
-    setTimeout(function(){ archSheet.hidden = true; }, 220);
+    clearBlobUrl();
+    archOverlay.classList.remove("on");
+    archSheet.classList.remove("on");
+    setTimeout(function(){ archSheet.hidden = true; }, 300);
   }
 
   function selectAllPre(pre, btn){
@@ -1435,6 +1447,61 @@ main::-webkit-scrollbar{display:none}
     } catch (e) {}
   }
 
+  function appendDeleteControl(container, it){
+    var wrap = document.createElement("div");
+    wrap.className = "arch-del-row";
+    var delBtn = document.createElement("button");
+    delBtn.type = "button";
+    delBtn.className = "arch-btn danger";
+    delBtn.textContent = "파일 삭제";
+    delBtn.addEventListener("click", function(){
+      wrap.innerHTML = "";
+      var msg = document.createElement("span");
+      msg.className = "arch-del-msg";
+      msg.textContent = "이 파일을 삭제할까요?";
+      var cancelBtn = document.createElement("button");
+      cancelBtn.type = "button";
+      cancelBtn.className = "arch-btn ghost";
+      cancelBtn.style.flex = "0 0 auto";
+      cancelBtn.style.padding = "10px 14px";
+      cancelBtn.textContent = "취소";
+      cancelBtn.addEventListener("click", function(){
+        wrap.replaceWith(appendDeleteControl(container, it));
+      });
+      var confirmBtn = document.createElement("button");
+      confirmBtn.type = "button";
+      confirmBtn.className = "arch-btn primary";
+      confirmBtn.style.flex = "0 0 auto";
+      confirmBtn.style.padding = "10px 14px";
+      confirmBtn.textContent = "삭제 확인";
+      confirmBtn.addEventListener("click", function(){
+        confirmBtn.disabled = true;
+        confirmBtn.textContent = "삭제 중...";
+        fetch("api/archive/delete", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name: it.name })
+        }).then(function(r){
+          if (!r.ok) throw new Error("delete_failed");
+          return r.json();
+        }).then(function(){
+          archItems = archItems.filter(function(x){ return x.name !== it.name; });
+          renderArchive();
+          closeArchSheet();
+        }).catch(function(){
+          confirmBtn.disabled = false;
+          confirmBtn.textContent = "삭제 실패";
+        });
+      });
+      wrap.appendChild(msg);
+      wrap.appendChild(cancelBtn);
+      wrap.appendChild(confirmBtn);
+    });
+    wrap.appendChild(delBtn);
+    container.appendChild(wrap);
+    return wrap;
+  }
+
   function openArchItem(it){
     archSheetIco.textContent = kindIco(it.kind);
     archSheetTitle.textContent = it.name;
@@ -1442,16 +1509,18 @@ main::-webkit-scrollbar{display:none}
     archSheetBody.innerHTML = '<div class="arch-empty">불러오는 중...</div>';
     archSheet.hidden = false;
     requestAnimationFrame(function(){
-      archOverlay.classList.add("open");
-      archSheet.classList.add("open");
+      archOverlay.classList.add("on");
+      archSheet.classList.add("on");
     });
     var enc = encodeURIComponent(it.name);
+    clearBlobUrl();
     if (it.kind === "text"){
       fetch("api/archive/text?name=" + enc).then(function(r){ return r.json(); }).then(function(d){
         archSheetBody.innerHTML = "";
+        var txt = d.text || "";
         var pre = document.createElement("pre");
         pre.className = "arch-pre";
-        pre.textContent = d.text || "";
+        pre.textContent = txt;
         var acts = document.createElement("div");
         acts.className = "arch-actions";
         var cpBtn = document.createElement("button");
@@ -1459,15 +1528,18 @@ main::-webkit-scrollbar{display:none}
         cpBtn.className = "arch-btn primary";
         cpBtn.textContent = "전체 선택 · 복사";
         cpBtn.addEventListener("click", function(){ selectAllPre(pre, cpBtn); });
+        var blob = new Blob([txt], { type: "text/plain;charset=utf-8" });
+        activeBlobUrl = URL.createObjectURL(blob);
         var dlA = document.createElement("a");
         dlA.className = "arch-btn ghost";
-        dlA.href = "api/archive/file?name=" + enc + "&dl=1";
+        dlA.href = activeBlobUrl;
         dlA.download = it.name;
         dlA.textContent = "파일 저장";
         acts.appendChild(cpBtn);
         acts.appendChild(dlA);
         archSheetBody.appendChild(pre);
         archSheetBody.appendChild(acts);
+        appendDeleteControl(archSheetBody, it);
       }).catch(function(){
         archSheetBody.innerHTML = '<div class="arch-empty">내용을 불러오지 못했어요.</div>';
       });
@@ -1475,20 +1547,99 @@ main::-webkit-scrollbar{display:none}
       archSheetBody.innerHTML = "";
       var img = document.createElement("img");
       img.className = "arch-img";
-      img.src = "api/archive/file?name=" + enc;
+      img.src = (it.size <= 180000 ? "api/archive/file?name=" : "api/archive/thumb?name=") + enc;
       img.alt = it.name;
       var acts = document.createElement("div");
       acts.className = "arch-actions";
-      var dlA = document.createElement("a");
-      dlA.className = "arch-btn primary";
-      dlA.href = "api/archive/file?name=" + enc + "&dl=1";
-      dlA.download = it.name;
-      dlA.textContent = "이미지 저장";
-      acts.appendChild(dlA);
+
+      if (it.size <= 180000){
+        var dlA = document.createElement("a");
+        dlA.className = "arch-btn primary";
+        dlA.textContent = "이미지 불러오는 중...";
+        dlA.href = "#";
+        acts.appendChild(dlA);
+        fetch("api/archive/file?name=" + enc).then(function(r){
+          if (!r.ok) throw new Error("fetch_failed");
+          return r.blob();
+        }).then(function(blob){
+          activeBlobUrl = URL.createObjectURL(blob);
+          dlA.href = activeBlobUrl;
+          dlA.download = it.name;
+          dlA.textContent = "이미지 저장";
+        }).catch(function(){
+          dlA.remove();
+        });
+      } else {
+        var prepBtn = document.createElement("button");
+        prepBtn.type = "button";
+        prepBtn.className = "arch-btn primary";
+        prepBtn.textContent = "원본 저장 (" + fmtSize(it.size) + ")";
+        prepBtn.addEventListener("click", function(){
+          prepBtn.disabled = true;
+          prepBtn.textContent = "원본 불러오는 중... 0%";
+          var parts = [];
+          var mime = "application/octet-stream";
+          function nextChunk(off){
+            return fetch("api/archive/chunk?name=" + enc + "&offset=" + off + "&length=120000")
+              .then(function(r){
+                if (!r.ok) throw new Error("chunk_failed");
+                return r.json();
+              })
+              .then(function(d){
+                if (d.mime) mime = d.mime;
+                var bin = atob(d.b64 || "");
+                var arr = new Uint8Array(bin.length);
+                for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+                parts.push(arr);
+                var pct = d.total ? Math.min(100, Math.round((d.next_offset / d.total) * 100)) : 100;
+                prepBtn.textContent = "원본 불러오는 중... " + pct + "%";
+                if (d.next_offset < d.total && d.next_offset > off){
+                  return nextChunk(d.next_offset);
+                }
+                return new Blob(parts, { type: mime });
+              });
+          }
+          nextChunk(0).then(function(blob){
+            clearBlobUrl();
+            activeBlobUrl = URL.createObjectURL(blob);
+            var readyA = document.createElement("a");
+            readyA.className = "arch-btn primary";
+            readyA.href = activeBlobUrl;
+            readyA.download = it.name;
+            readyA.textContent = "저장하기 (한 번 더 탭)";
+            prepBtn.replaceWith(readyA);
+            try { readyA.click(); } catch (e) {}
+          }).catch(function(){
+            prepBtn.disabled = false;
+            prepBtn.textContent = "다시 시도 (" + fmtSize(it.size) + ")";
+          });
+        });
+        acts.appendChild(prepBtn);
+      }
+
+      var chatA = document.createElement("a");
+      chatA.className = "arch-btn ghost";
+      chatA.href = "prompt:" + "downloads/" + it.name + " 파일 채팅으로 보내줘";
+      chatA.textContent = "채팅으로 받기";
+      acts.appendChild(chatA);
       archSheetBody.appendChild(img);
       archSheetBody.appendChild(acts);
+      appendDeleteControl(archSheetBody, it);
     } else {
-      archSheetBody.innerHTML = '<div class="arch-empty">영상 파일은 채팅 또는 보관함 미디어 탭에서 확인·저장하실 수 있어요.</div>';
+      archSheetBody.innerHTML = "";
+      var msg = document.createElement("div");
+      msg.className = "arch-empty";
+      msg.textContent = "영상 파일(" + fmtSize(it.size) + ")은 아래 버튼을 누르면 채팅으로 바로 보내드릴게요.";
+      var acts = document.createElement("div");
+      acts.className = "arch-actions";
+      var chatA = document.createElement("a");
+      chatA.className = "arch-btn primary";
+      chatA.href = "prompt:" + "downloads/" + it.name + " 영상 채팅으로 보내줘";
+      chatA.textContent = "채팅으로 영상 받기";
+      acts.appendChild(chatA);
+      archSheetBody.appendChild(msg);
+      archSheetBody.appendChild(acts);
+      appendDeleteControl(archSheetBody, it);
     }
   }
 
